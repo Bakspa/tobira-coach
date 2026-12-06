@@ -1,5 +1,5 @@
 // Configuratie van de TOBIRA-Coaching-site (Docusaurus), zelfde opzet als bakspa.nl.
-// Teksten staan NIET hier, maar in de map `inhoud/` (homepage, programma)
+// Teksten staan NIET hier, maar in de map `inhoud/` (homepage, werkboek)
 // en in de map `blog/` (artikelen). Zie de readme.
 
 const fs = require('fs');
@@ -116,13 +116,12 @@ const config = {
       // Links naast het logo, rechts de kennismakingsknop (zelfde opzet als bakspa.nl).
       // activeBaseRegex '^$' voorkomt dat de #-links altijd als "actief" oplichten.
       items: [
-        {to: '/#reis', label: 'De reis', position: 'left', activeBaseRegex: '^$'},
-        {to: '/#programma', label: 'Programma', position: 'left', activeBaseRegex: '^$'},
-        {to: '/#vormen', label: 'Coaching & workshops', position: 'left', activeBaseRegex: '^$'},
+        {to: '/#boek', label: 'Het boek', position: 'left', activeBaseRegex: '^$'},
+        {to: '/#werkboek', label: 'Werkboek', position: 'left', activeBaseRegex: '^$'},
         ...(BLOG_AAN ? [{to: '/blog', label: 'Blog', position: 'left', activeBasePath: 'blog'}] : []),
         {to: '/#over', label: 'Over mij', position: 'right', activeBaseRegex: '^$'},
         {to: '/#faq', label: 'Vragen', position: 'right', activeBaseRegex: '^$'},
-        {to: '/#contact', label: 'Kennismaken', position: 'right', className: 'navbar-cta', activeBaseRegex: '^$'},
+        {to: '/#contact', label: 'Contact', position: 'right', className: 'navbar-cta', activeBaseRegex: '^$'},
       ],
     },
     footer: {

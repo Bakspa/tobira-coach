@@ -8,7 +8,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Tekst from '@site/src/components/Tekst';
 
 // De opbouw van de homepage. Alle teksten staan in inhoud/home.yml
-// en het programma in inhoud/programma.yml.
+// en de workshops van het werkboek in inhoud/werkboek.yml.
 
 const LABELS = {to: 'TO · Inspiratie', bi: 'BI · Motivatie', tobira: 'Intermezzo', ra: 'RA · Activatie'};
 const FILTERS = [
@@ -63,8 +63,8 @@ function Hero({h}) {
           <h1><Tekst>{h.titel}</Tekst></h1>
           <p className="lead"><Tekst>{h.intro}</Tekst></p>
           <div className="cta-row">
-            <Link className="btn" to="#contact">{h.knop}</Link>
-            <Link className="btn btn-ghost" to="#reis">{h.knop_tweede}</Link>
+            <Link className="btn" to={h.knop_link}>{h.knop}</Link>
+            <Link className="btn btn-ghost" to={h.knop_tweede_link}>{h.knop_tweede}</Link>
           </div>
           <ul className="badges" aria-label="De drie fasen">
             {(h.rollen || []).map((r) => <li key={r}>{r}</li>)}
@@ -76,34 +76,41 @@ function Hero({h}) {
   );
 }
 
-function Reis({r}) {
+function Boek({b}) {
   return (
-    <section id="reis" className="section">
+    <section id="boek" className="section">
       <div className="wrap">
-        <Kop {...r} />
+        <div className="boek-intro">
+          <img className="boek-omslag" src={useBaseUrl(b.omslag)} alt={b.omslag_tekst} width="520" height="734" loading="lazy" />
+          <div>
+            <p className="eyebrow">{b.eyebrow}</p>
+            <h2><Tekst>{b.titel}</Tekst></h2>
+            {b.alineas.map((a, i) => <p key={i}><Tekst>{a}</Tekst></p>)}
+          </div>
+        </div>
         <div className="fase-grid">
-          {r.fasen.map((f) => (
+          {b.fasen.map((f) => (
             <article key={f.letters} className={'fase fase-' + f.kleur}>
               <span className="fase-letters" aria-hidden="true">{f.letters}</span>
               <h3>{f.titel}</h3>
-              <p className="fase-naam">{f.fase}</p>
+              <p className="fase-naam">{f.fase} · {f.hoofdstukken}</p>
               <p><Tekst>{f.tekst}</Tekst></p>
             </article>
           ))}
         </div>
-        {r.slot && <p className="slotzin">{r.slot}</p>}
+        {b.slot && <p className="slotzin">{b.slot}</p>}
       </div>
     </section>
   );
 }
 
-function Programma({p, lijst, onKies}) {
+function Werkboek({w, lijst, onKies}) {
   const [filter, setFilter] = useState('all');
   const zichtbaar = lijst.filter((c) => filter === 'all' || c.fase === filter);
   return (
-    <section id="programma" className="section section-alt">
+    <section id="werkboek" className="section section-alt">
       <div className="wrap">
-        <Kop {...p} />
+        <Kop {...w} />
         <div className="filters" role="group" aria-label="Filter op fase">
           {FILTERS.map(([k, label]) => (
             <button key={k} type="button" className={'chip' + (filter === k ? ' is-active' : '')} onClick={() => setFilter(k)}>{label}</button>
@@ -111,41 +118,20 @@ function Programma({p, lijst, onKies}) {
         </div>
         <div className="course-grid" aria-live="polite">
           {zichtbaar.map((c) => (
-            <article key={c.titel} className={'course fase-' + c.fase}>
+            <article key={c.nummer} className={'course fase-' + c.fase}>
               <div className="course-top">
                 <span className="tag">{LABELS[c.fase] || c.fase}</span>
-                <span className="days">{c.nummer ? `Hoofdstuk ${c.nummer}` : 'Intermezzo'}</span>
+                <span className="days">{c.duur}</span>
               </div>
+              <p className="course-nr">Workshop {c.nummer} · {c.hoofdstuk}</p>
               <h3>{c.titel}</h3>
               <p className="course-text">{c.tekst}</p>
-              <p className="cert">Model: {c.model}</p>
-              <Link className="link" to="#contact" onClick={() => onKies(c.titel)}>Bespreken →</Link>
+              <p className="cert">Kernmodel: {c.kernmodel}<br />Werkblad: {c.werkblad}</p>
+              <Link className="link" to="#contact" onClick={() => onKies(`Workshop ${c.nummer}: ${c.titel}`)}>Vraag over deze workshop →</Link>
             </article>
           ))}
         </div>
-        {p.noot && <p className="note"><Tekst>{p.noot}</Tekst></p>}
-      </div>
-    </section>
-  );
-}
-
-function Vormen({v}) {
-  return (
-    <section id="vormen" className="section">
-      <div className="wrap">
-        <Kop {...v} />
-        <div className="two-col">
-          {v.blokken.map((b) => (
-            <article key={b.titel} className="panel">
-              <h3>{b.titel}</h3>
-              <p><Tekst>{b.tekst}</Tekst></p>
-              <ul className="checks">{b.punten.map((p) => <li key={p}><Tekst>{p}</Tekst></li>)}</ul>
-            </article>
-          ))}
-        </div>
-        <ol className="steps">
-          {v.stappen.map((s) => <li key={s.titel}><strong>{s.titel}</strong><span><Tekst>{s.tekst}</Tekst></span></li>)}
-        </ol>
+        {w.noot && <p className="note"><Tekst>{w.noot}</Tekst></p>}
       </div>
     </section>
   );
@@ -213,17 +199,16 @@ function Faq({f}) {
   );
 }
 
-function Contact({c, programma, gekozen, setGekozen}) {
+function Contact({c, werkboek, gekozen, setGekozen}) {
   function verstuur(e) {
     e.preventDefault();
     const form = e.currentTarget;
     if (!form.reportValidity()) return;
     const d = new FormData(form);
-    const subject = 'Kennismaking ' + (d.get('vorm') || '') + (d.get('onderwerp') ? ': ' + d.get('onderwerp') : '');
+    const subject = 'TOBIRA: ' + (d.get('onderwerp') || 'vraag');
     const body = [
       'Naam: ' + d.get('naam'), 'Organisatie: ' + d.get('organisatie'), 'E-mail: ' + d.get('email'),
-      'Onderwerp: ' + (d.get('onderwerp') || 'nog niet zeker'), 'Vorm: ' + d.get('vorm'),
-      'Aantal deelnemers: ' + d.get('aantal'), '', d.get('bericht'),
+      'Onderwerp: ' + (d.get('onderwerp') || 'algemeen'), '', d.get('bericht'),
     ].join('\n');
     window.location.href = `mailto:${c.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   }
@@ -241,18 +226,15 @@ function Contact({c, programma, gekozen, setGekozen}) {
           <label>Naam<input name="naam" required autoComplete="name" /></label>
           <label>Organisatie<input name="organisatie" autoComplete="organization" /></label>
           <label>E-mail<input name="email" type="email" required autoComplete="email" /></label>
-          <div className="form-row">
-            <label>Onderwerp
-              <select name="onderwerp" value={gekozen} onChange={(e) => setGekozen(e.target.value)}>
-                <option value="">Nog niet zeker</option>
-                <option>Het volledige TOBIRA-traject</option>
-                {programma.map((t) => <option key={t.titel}>{t.titel}</option>)}
-              </select>
-            </label>
-            <label>Vorm<select name="vorm">{c.vormen.map((v) => <option key={v}>{v}</option>)}</select></label>
-          </div>
-          <label>Aantal deelnemers<input name="aantal" type="number" min="1" inputMode="numeric" /></label>
-          <label>Toelichting<textarea name="bericht" rows="4" /></label>
+          <label>Onderwerp
+            <select name="onderwerp" value={gekozen} onChange={(e) => setGekozen(e.target.value)}>
+              <option value="">Algemene vraag</option>
+              <option>Het boek</option>
+              <option>Het werkboek</option>
+              {werkboek.map((t) => <option key={t.nummer}>{`Workshop ${t.nummer}: ${t.titel}`}</option>)}
+            </select>
+          </label>
+          <label>Je vraag of bericht<textarea name="bericht" rows="5" required /></label>
           <button className="btn" type="submit">Verstuur via e-mail</button>
           <p className="form-hint">Dit opent je e-mailprogramma met een vooraf ingevuld bericht.</p>
         </form>
@@ -261,10 +243,10 @@ function Contact({c, programma, gekozen, setGekozen}) {
   );
 }
 
-const ANKERS = ['top', 'reis', 'programma', 'vormen', 'over', 'blog', 'faq', 'contact'];
+const ANKERS = ['top', 'boek', 'werkboek', 'over', 'blog', 'faq', 'contact'];
 
 export default function Home() {
-  const {home, programma} = usePluginData('tobira-inhoud');
+  const {home, werkboek} = usePluginData('tobira-inhoud');
   const brokenLinks = useBrokenLinks();
   ANKERS.forEach((a) => brokenLinks.collectAnchor(a));
   const {siteConfig} = useDocusaurusContext();
@@ -273,7 +255,7 @@ export default function Home() {
   return (
     <Layout
       title="Leiderschap dat deuren opent"
-      description="TOBIRA-Coaching helpt leidinggevenden uit hun ivoren toren te stappen en medewerkers echt te betrekken. Coaching en workshops in drie fasen: Inspireer, Motiveer, Activeer.">
+      description="TOBIRA – Leiderschap dat deuren opent. Het boek en werkboek die leidinggevenden helpen uit hun ivoren toren te stappen en medewerkers echt te betrekken, in drie fasen: Inspireer, Motiveer, Activeer.">
       <main className="tb">
         <Hero h={home.hero} />
         <section className="usp">
@@ -281,13 +263,12 @@ export default function Home() {
             {home.usp.map((u) => <div key={u.titel}><strong>{u.titel}</strong><span><Tekst>{u.tekst}</Tekst></span></div>)}
           </div>
         </section>
-        <Reis r={home.reis} />
-        <Programma p={home.programma} lijst={programma} onKies={setGekozen} />
-        <Vormen v={home.vormen} />
+        <Boek b={home.boek} />
+        <Werkboek w={home.werkboek} lijst={werkboek} onKies={setGekozen} />
         <Over o={home.over} />
         {blogAan && <Blog b={home.blog} linkedin={home.contact.linkedin} />}
         <Faq f={home.faq} />
-        <Contact c={home.contact} programma={programma} gekozen={gekozen} setGekozen={setGekozen} />
+        <Contact c={home.contact} werkboek={werkboek} gekozen={gekozen} setGekozen={setGekozen} />
       </main>
     </Layout>
   );

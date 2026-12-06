@@ -1,0 +1,105 @@
+# Het werkboek: één blok per workshop.
+#
+# fase: to (Inspiratie), bi (Motivatie), tobira (Intermezzo: het TOBIRA-gespreksmodel) of ra (Activatie)
+# nummer: nummer van de workshop in het werkboek
+# hoofdstuk: het hoofdstuk in het boek waar de workshop bij hoort
+# duur: hoe lang de workshop duurt
+# kernmodel: het model waar de workshop op draait
+# werkblad: het werkblad dat deelnemers meekrijgen
+
+- fase: to
+  nummer: 1
+  titel: Mijn Johari Window
+  tekst: Vergroot je Arena, verklein je Blinde Vlek en maak de Façade bespreekbaar, met feedback in NVC-taal.
+  hoofdstuk: "Hoofdstuk 1"
+  duur: 120–150 min
+  kernmodel: Johari Window
+  werkblad: Mijn Johari Window
+- fase: to
+  nummer: 2
+  titel: De Ladder Ontmantelen
+  tekst: Maak je automatische denkpatronen zichtbaar en bouw een gedeelde teamtaal om de ladder samen af te dalen.
+  hoofdstuk: "Hoofdstuk 2"
+  duur: 150 min
+  kernmodel: Ladder of Inference
+  werkblad: De Inferentieladder
+- fase: to
+  nummer: 3
+  titel: Door andermans bril
+  tekst: Breng de reis van een medewerker of stakeholder in kaart en ontdek wat je miste.
+  hoofdstuk: "Hoofdstuk 3"
+  duur: 3 uur
+  kernmodel: Customer / Stakeholder Journey
+  werkblad: Persona & Journey Map
+- fase: bi
+  nummer: 4
+  titel: SDT in actie
+  tekst: Onderzoek hoe jij als manager autonomie, competentie en verbondenheid voedt, of onbedoeld frustreert.
+  hoofdstuk: "Hoofdstuk 5"
+  duur: 3,5 uur
+  kernmodel: Self-Determination Theory
+  werkblad: SDT-Scanformulier
+- fase: bi
+  nummer: 5
+  titel: Van inzicht naar mindset-shift
+  tekst: Herken fixed-mindset patronen en ontwikkel een groeimindset, in jezelf en in je team.
+  hoofdstuk: "Hoofdstuk 6"
+  duur: 2,5 uur
+  kernmodel: Growth Mindset
+  werkblad: Mijn Mindset-Trigger Werkblad
+- fase: bi
+  nummer: 6
+  titel: "Waardebewust leiden: WHY & Personal Leadership Canvas"
+  tekst: Formuleer je persoonlijke leiderschaps-WHY en breng je waarden, krachten, uitdagingen en impact in kaart.
+  hoofdstuk: "Hoofdstuk 7"
+  duur: 90–95 min
+  kernmodel: Personal Leadership Canvas
+  werkblad: WHY-formulering & Personal Leadership Canvas
+- fase: tobira
+  nummer: 7
+  titel: Het TOBIRA-gespreksmodel oefenen
+  tekst: Oefen de zes stappen van TOBIRA als coachend gesprekskader, van waarnemen naar bewegen.
+  hoofdstuk: Intermezzo
+  duur: 2 uur
+  kernmodel: TOBIRA-gespreksmodel
+  werkblad: TOBIRA-gesprekskaart & Observatieformulier
+- fase: ra
+  nummer: 8
+  titel: Gedragsarchitectuur
+  tekst: Bouw nieuwe leiderschapsgewoonten met het Fogg Behavior Model en Tiny Habits.
+  hoofdstuk: "Hoofdstuk 8"
+  duur: 2 uur
+  kernmodel: Fogg Behavior Model + Tiny Habits
+  werkblad: MAP-Analyse & Tiny Habit Ontwerp
+- fase: ra
+  nummer: 9
+  titel: GROW in de praktijk
+  tekst: Oefen coachende gesprekken met het GROW-model, van antwoorden geven naar vragen stellen.
+  hoofdstuk: "Hoofdstuk 9"
+  duur: 2,5 uur
+  kernmodel: GROW-model
+  werkblad: GROW-Vragenkaart & Observatieformulier
+- fase: ra
+  nummer: 10
+  titel: Feedbackcultuur bouwen
+  tekst: Maak feedback veilig, concreet en normaal met SBI en Radical Candor.
+  hoofdstuk: "Hoofdstuk 10"
+  duur: 3 uur
+  kernmodel: SBI + Radical Candor
+  werkblad: SBI-Oefenkaarten & Feedbacknormen
+- fase: ra
+  nummer: 11
+  titel: Balanceren in dialoog
+  tekst: Leer je mening te verdedigen én te onderzoeken, en maak vergaderingen rijker.
+  hoofdstuk: "Hoofdstuk 11"
+  duur: 2 uur
+  kernmodel: Advocacy & Inquiry
+  werkblad: Zelfmeting & Teamspiegels
+- fase: ra
+  nummer: 12
+  titel: Afstemmen op de ander
+  tekst: Pas je leiderschapsstijl bewust aan op de ontwikkelfase van je medewerker.
+  hoofdstuk: "Hoofdstuk 12"
+  duur: 2,5–3 uur
+  kernmodel: Situationeel Leiderschap
+  werkblad: Teamdiagnose Matrix & Stijl-Match

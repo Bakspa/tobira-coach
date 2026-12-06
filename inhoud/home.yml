@@ -9,80 +9,60 @@
 hero:
   eyebrow: TOBIRA®-Coaching voor leidinggevenden
   titel: Leiderschap dat *deuren* opent.
-  intro: Je werkt hard, je bent betrokken en je wilt dat je team groeit. En toch haken mensen af en zakt de energie weg. TOBIRA helpt je uit de ivoren toren te stappen en je mensen echt in beweging te brengen, niet door harder te duwen, maar door naast hen te staan bij de deur.
-  knop: Plan een kennismaking
-  knop_tweede: Bekijk de reis
+  intro: Je werkt hard, je bent betrokken en je wilt dat je team groeit. En toch haken mensen af en zakt de energie weg. Het boek *Leiderschap dat deuren opent* en het bijbehorende werkboek helpen je uit de ivoren toren te stappen en je mensen echt in beweging te brengen, niet door harder te duwen, maar door naast hen te staan bij de deur.
+  knop: Over het boek
+  knop_link: "#boek"
+  knop_tweede: Naar het werkboek
+  knop_tweede_link: "#werkboek"
   rollen:
     - Inspireer
     - Motiveer
     - Activeer
 
 usp:
-  - titel: Uit de praktijk
-    tekst: Geen bureaumodel, maar wat werkt in echte teams
-  - titel: Coachend leiden
-    tekst: Vragen stellen in plaats van antwoorden geven
+  - titel: Het boek
+    tekst: Twaalf modellen, steeds direct toegepast op leiderschap
+  - titel: Het werkboek
+    tekst: Een workshop met werkbladen bij elk hoofdstuk
   - titel: Met je team
     tekst: Workshops voor het managementteam onderling
-  - titel: Blijvend
-    tekst: Terugkomsessies die theorie verankeren in de dagelijkse praktijk
+  - titel: Uit de praktijk
+    tekst: Geen bureaumodel, maar wat werkt in echte teams
 
-reis:
-  eyebrow: De reis
-  titel: Drie fasen, één deur
-  intro: "In het Japans betekent *tobira* (扉) deur. Een echte deur, zwaar, met een drempel. De drie lettergrepen TO, BI en RA geven de drie fasen van de reis hun naam: voor de deur staan, de deur openen, de drempel over."
+boek:
+  eyebrow: Het boek
+  titel: Leiderschap dat deuren opent
+  omslag: img/boek-omslag.jpg
+  omslag_tekst: "Omslag van het boek TOBIRA – Leiderschap dat deuren opent, door Willem-Peter Perquin"
+  alineas:
+    - "In het Japans betekent *tobira* (扉) deur. Een echte deur, zwaar, met een drempel. Een deur die je bewust moet openen, en waarachter iets ligt dat je nog niet kent. Leiderschap is in de kern niets anders dan mensen helpen door deuren te gaan: niet voor hen doorlopen, maar naast hen staan op het moment dat ze aarzelen."
+    - Het boek volgt die reis in drie fasen. Elk hoofdstuk legt een bewezen model uit en past het direct toe op jouw leiderschapsstijl, met een workshop, reflectievragen en een herkenbare praktijkcase. Halverwege laat het intermezzo zien hoe de drie fasen samenkomen in één coachend gesprek, het TOBIRA-gespreksmodel.
   fasen:
     - letters: TO
       kleur: to
       titel: Voor de deur
       fase: Inspiratie
-      tekst: Het begint bij nieuwsgierigheid. Je leert zien wat je eerder niet zag, je eigen aannames, je blinde vlekken en de dynamiek onder de oppervlakte van je team. Niet door te duwen of te trekken, maar door te laten voelen dat het de moeite waard is om te kijken.
+      hoofdstukken: Hoofdstuk 1–4
+      tekst: Het begint bij nieuwsgierigheid. Je leert zien wat je eerder niet zag, je eigen aannames, je blinde vlekken en de dynamiek onder de oppervlakte van je team.
     - letters: BI
       kleur: bi
       titel: De deur openen
       fase: Motivatie
+      hoofdstukken: Hoofdstuk 5–7
       tekst: Nieuwsgierigheid alleen is niet genoeg. De deur echt openen vraagt moed. Je ontdekt wat mensen in beweging zet en hoe je veiligheid biedt, zodat fouten maken leren wordt en geen falen.
     - letters: RA
       kleur: ra
       titel: De drempel over
       fase: Activatie
-      tekst: Dan de spannendste stap, de eerste voet over de drempel. Met concrete gereedschappen voor gesprekken die leiden tot echte, haalbare verandering. Klein genoeg om werkelijk gezet te worden, en daarna samen reflecteren.
+      hoofdstukken: Hoofdstuk 8–12
+      tekst: Dan de spannendste stap, de eerste voet over de drempel. Met concrete gereedschappen voor gesprekken die leiden tot echte, haalbare verandering.
   slot: De deur staat voor je. Jij bepaalt of je hem opent.
 
-programma:
-  eyebrow: Programma
-  titel: Twaalf modellen, direct toegepast
-  intro: Elk onderdeel koppelt een bewezen model aan jouw leiderschapsstijl, met een workshop, reflectievragen en een herkenbare praktijkcase. Filter op fase. Elk onderdeel kan als losse workshop of als deel van het volledige traject.
-  noot: De modellen sluiten aan op het boek *Leiderschap dat deuren opent*. Zoek je iets specifieks voor jouw team? [Vraag het gerust.](#contact)
-
-vormen:
-  eyebrow: Coaching & workshops
-  titel: Alleen, of samen met je team
-  blokken:
-    - titel: Persoonlijke coaching
-      tekst: Voor de leidinggevende die zelf wil groeien, bijvoorbeeld in een nieuwe rol of op een moment dat het schuurt.
-      punten:
-        - Coachgesprekken in je eigen tempo, op locatie of online
-        - Werken met je eigen situaties en lastige gesprekken
-        - Het TOBIRA-gespreksmodel leren toepassen in je dagelijkse werk
-        - Reflectie tussen de sessies met het werkboek
-    - titel: Traject voor het managementteam
-      tekst: Voor een managementteam of leiderschapsgroep die samen de stap wil zetten naar coachend leiden.
-      punten:
-        - Workshops per fase, voor het managementteam onderling
-        - Oefeningen met jullie eigen casussen en teams
-        - Een gedeelde taal voor feedback, vragen en besluiten
-        - Terugkomsessies om het geleerde te verankeren
-        - "Optioneel: individuele coaching naast het traject"
-  stappen:
-    - titel: Kennismaking
-      tekst: We verkennen waar jij of jullie nu staan (30 min.)
-    - titel: Voorstel
-      tekst: Een traject op maat, met vorm, data en een vaste prijs
-    - titel: De reis
-      tekst: Coaching en workshops door TO, BI en RA
-    - titel: Terugkomen
-      tekst: Samen kijken wat de eerste stappen hebben opgeleverd
+werkboek:
+  eyebrow: Het werkboek
+  titel: Van lezen naar doen
+  intro: Het werkboek is de praktijkcompanion bij het boek. Bij elk hoofdstuk hoort een workshop met een stap-voor-stap facilitatorgids, materialen, tips en kant-en-klare werkbladen. Bedoeld voor HR-professionals, facilitators en leidinggevenden die de workshop zelf met hun managementteam willen draaien. Filter op fase.
+  noot: Elke workshop sluit af met een persoonlijk commitment en een follow-up na twee tot vier weken. Vragen over een workshop? [Neem contact op.](#contact)
 
 over:
   eyebrow: Over mij
@@ -116,25 +96,21 @@ faq:
   eyebrow: Vragen
   titel: Veelgestelde vragen
   vragen:
-    - vraag: Voor wie is TOBIRA-Coaching bedoeld?
+    - vraag: Voor wie is het boek bedoeld?
       antwoord: Voor iedereen die leiding geeft of richting geeft aan anderen, van teamlead, product owner en scrum master tot afdelingshoofd en directeur. Vooral voor wie merkt dat hard werken en goede bedoelingen niet genoeg zijn om een team in beweging te krijgen.
-    - vraag: Moet ik het boek gelezen hebben?
-      antwoord: Nee. Het boek en het werkboek ondersteunen het traject, maar je kunt zonder voorkennis instappen. Tijdens de coaching en workshops werken we met jouw eigen praktijk.
-    - vraag: Wat is het verschil tussen coaching en een workshop?
-      antwoord: Coaching is persoonlijk en gaat over jouw situatie en jouw gesprekken. Een workshop doe je samen met het managementteam, zodat jullie een gedeelde taal ontwikkelen en elkaar scherp houden. Veel teams combineren beide.
-    - vraag: Kan het online?
-      antwoord: Ja. Coachgesprekken kunnen goed online. Workshops voor het managementteam doen we bij voorkeur op locatie, omdat de interactie dan beter landt, maar online is mogelijk.
-    - vraag: Wat kost een traject?
-      antwoord: Dat hangt af van de vorm, de duur en het aantal deelnemers. Je krijgt altijd vooraf een voorstel met een vaste prijs. [Plan een kennismaking.](#contact)
+    - vraag: Wat is het verschil tussen het boek en het werkboek?
+      antwoord: Het boek legt de modellen uit en laat zien hoe ze werken in de leiderschapspraktijk. Het werkboek geeft je alles om die modellen ook echt te laten leven in je team, met per hoofdstuk een workshop, facilitatorinstructies en werkbladen.
+    - vraag: Kan ik de workshops zelf begeleiden?
+      antwoord: Ja. Het werkboek is geschreven voor de persoon die de workshop begeleidt, of dat nu een HR-professional, een trainer of een leidinggevende met het eigen managementteam is. Elke workshop heeft een stap-voor-stap gids van opening tot afsluiting.
+    - vraag: Moet ik de workshops in volgorde doen?
+      antwoord: Nee. De workshops volgen de fasen TO, BI en RA, maar elke workshop staat op zichzelf. Kies wat past bij wat er nu in je team speelt.
+    - vraag: Waar vind ik de werkbladen?
+      antwoord: De werkbladen staan achterin elk workshophoofdstuk van het werkboek en zijn gemaakt om op A4 of A3 te printen. Een digitale versie om te downloaden komt op deze site.
 
 contact:
   eyebrow: Contact
   titel: Laten we kennismaken
-  intro: Vertel kort waar je staat en wat je zoekt. Ik reageer binnen twee werkdagen met een voorstel of een moment om te bellen.
+  intro: Vragen over het boek, het werkboek of een van de workshops? Laat het weten. Ik reageer binnen twee werkdagen.
   # LET OP: e-mailadres nog controleren (tijdelijk het Bakspa-adres).
   email: perquin@bakspa.nl
   linkedin: https://nl.linkedin.com/in/perquin
-  vormen:
-    - Persoonlijke coaching
-    - Traject managementteam
-    - Losse workshop

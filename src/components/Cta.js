@@ -11,8 +11,8 @@ export default function Cta({titel, children}) {
       <h2>{titel}</h2>
       <div>{children}</div>
       <div className="cta-row">
-        <Link className="btn" to="/#contact">Plan een kennismaking</Link>
-        <Link className="btn btn-ghost" to="/#programma">Bekijk het programma</Link>
+        <Link className="btn" to="/#boek">Over het boek</Link>
+        <Link className="btn btn-ghost" to="/#werkboek">Bekijk het werkboek</Link>
       </div>
     </aside>
   );
