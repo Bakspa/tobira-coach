@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Tekst from '@site/src/components/Tekst';
 
 // De opbouw van de homepage. Alle teksten staan in inhoud/home.yml
@@ -266,6 +267,8 @@ export default function Home() {
   const {home, programma} = usePluginData('tobira-inhoud');
   const brokenLinks = useBrokenLinks();
   ANKERS.forEach((a) => brokenLinks.collectAnchor(a));
+  const {siteConfig} = useDocusaurusContext();
+  const blogAan = siteConfig.customFields.blogAan;
   const [gekozen, setGekozen] = useState('');
   return (
     <Layout
@@ -282,7 +285,7 @@ export default function Home() {
         <Programma p={home.programma} lijst={programma} onKies={setGekozen} />
         <Vormen v={home.vormen} />
         <Over o={home.over} />
-        <Blog b={home.blog} linkedin={home.contact.linkedin} />
+        {blogAan && <Blog b={home.blog} linkedin={home.contact.linkedin} />}
         <Faq f={home.faq} />
         <Contact c={home.contact} programma={programma} gekozen={gekozen} setGekozen={setGekozen} />
       </main>
