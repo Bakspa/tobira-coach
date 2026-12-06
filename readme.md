@@ -1,0 +1,89 @@
+# tobira-coach.nl
+
+Website van TOBIRA-Coaching: coaching en workshops voor leidinggevenden, in drie fasen (Inspireer, Motiveer, Activeer).
+Gebouwd met [Docusaurus](https://docusaurus.io), met dezelfde opzet als [bakspa.nl](https://bakspa.nl), en gepubliceerd op GitHub Pages.
+Kleuren en sfeer komen uit het boekontwerp *Leiderschap dat deuren opent*.
+
+## Teksten aanpassen
+
+Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te raken.
+
+| Wat | Bestand |
+|---|---|
+| Homepage: hero, voordelen, de reis (TO/BI/RA), coaching & workshops, over mij, blogkaarten, FAQ, contact | [`inhoud/home.yml`](inhoud/home.yml) |
+| Programma: de modellen per fase (titel, fase, hoofdstuk, tekst, model) | [`inhoud/programma.yml`](inhoud/programma.yml) |
+| Blogartikelen | [`blog/`](blog/) (één `.md`-bestand per artikel) |
+
+### Een taal- of tikfout herstellen, in je browser
+
+1. Open het bestand op GitHub en klik op het potloodje (**Edit this file**).
+2. Pas de tekst aan.
+3. Klik op **Commit changes…**, kies *Create a new branch and start a pull request* en klik op **Propose changes**.
+4. GitHub bouwt de site als controle. Groen vinkje? Klik **Merge pull request**. Binnen een paar minuten staat de wijziging live.
+
+### Spelregels voor de `.yml`-bestanden
+
+- Verander alleen de tekst achter de dubbele punt of na het streepje; laat de inspringing (spaties vooraan) staan.
+- Bevat een tekst een dubbele punt (`:`) of begint hij met een aanhalingsteken, zet de hele tekst dan tussen aanhalingstekens: `tekst: "Let op: zo dus"`.
+- In teksten werken **vet** (`**vet**`), *cursief* (`*cursief*`) en links (`[tekst](https://adres)`).
+
+### Spelregels voor blogartikelen (`.md`)
+
+- Bovenaan staat tussen `---` de informatie over het artikel: titel, adres (`slug`), omschrijving voor Google en LinkedIn, en de afbeelding.
+- De datum in de bestandsnaam bepaalt alleen de volgorde; hij wordt nergens getoond.
+- Alles boven `<!-- truncate -->` verschijnt als inleiding in het blogoverzicht.
+- **Kernzin:** `<div className="citaat">` … `</div>`, met een lege regel erboven en eronder.
+- **Faseblok** in de kleur van een fase: `<div className="fase-blok fase-to">` (of `fase-bi`, `fase-ra`).
+- **Bolletjeslijst met amber stippen:** zet de lijst tussen `<div className="checks">` en `</div>`.
+- **Bouwstenen:** `<Cta titel="…">tekst</Cta>` (blok met kennismakingsknop) en `<DeelOpLinkedIn tekst="Herkenbaar?" />`.
+- Gebruik geen accolades `{ }` in gewone tekst; die betekenen iets speciaals.
+
+### Nieuw blogartikel
+
+1. Kopieer `blog/2026-12-06-waarom-tobira.md` naar `JJJJ-MM-DD-korte-titel.md` en pas de gegevens bovenaan aan.
+2. Maak een illustratie (1200×627) in `static/img/blog/`. Het voorbeeld staat in [`illustraties/`](illustraties/) (`rsvg-convert bron.svg -o static/img/blog/naam.png`).
+3. Zet het artikel bovenaan bij `blog: uitgelicht:` in `inhoud/home.yml` als het op de homepage moet staan (maximaal drie).
+
+## Kleuren (uit het boekontwerp)
+
+| Rol | Kleur |
+|---|---|
+| TO · Inspiratie | amber `#F8AA00` |
+| BI · Motivatie | bruin `#633825` |
+| RA · Activatie | oranje `#EC6711` |
+| Accent ("Dit is de fase van …") | teal `#61AAA6` |
+| Donker (omslag, hero, footer) | `#483A30` |
+| Zachte vlakken | crème `#FFF5E9`, zand `#F6F3EF` |
+
+Het boek gebruikt het lettertype Graphik (betaald); de site gebruikt de vrije, verwante Hanken Grotesk.
+Alle kleuren staan bovenaan in [`src/css/custom.css`](src/css/custom.css).
+
+## Publiceren op GitHub Pages
+
+De site wordt gebouwd en gepubliceerd door GitHub Actions (`.github/workflows/deploy.yml`).
+
+- *Settings → Pages → Build and deployment → Source* moet op **GitHub Actions** staan.
+- **Eigen domein:** `docusaurus.config.js` (`url: 'https://tobira-coach.nl'`) en `static/CNAME` (`tobira-coach.nl`).
+  - *Settings → Pages → Custom domain* op `tobira-coach.nl`, met **Enforce HTTPS** aan.
+  - DNS bij de registrar: vier A-records voor `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) en een CNAME-record `www` → `bakspa.github.io`.
+
+## Lokaal bekijken (optioneel)
+
+```bash
+npm install
+npm start        # ontwikkelserver op http://localhost:3000/
+npm run build    # bouwt de site in de map build/
+```
+
+## Structuur
+
+| Map / bestand | Inhoud |
+|---|---|
+| `inhoud/` | Teksten van de homepage en het programma |
+| `blog/` | Blogartikelen |
+| `static/img/` | Logo, foto, blogillustraties, preview-afbeelding |
+| `illustraties/` | Bronbestanden (SVG) van logo en blogillustraties |
+| `src/pages/index.js` | Opbouw van de homepage (leest `inhoud/`) |
+| `src/components/`, `src/theme/` | Bouwstenen en aanpassingen aan Docusaurus |
+| `src/css/custom.css` | Vormgeving (kleuren uit het boekontwerp) |
+| `docusaurus.config.js` | Instellingen: menu, footer, adres van de site |
