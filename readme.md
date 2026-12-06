@@ -1,4 +1,6 @@
-# tobira-coach.nl
+# tobira-coach
+
+De site staat (tijdelijk) op **https://bakspa.github.io/tobira-coach/**.
 
 Website van TOBIRA-Coaching: coaching en workshops voor leidinggevenden, in drie fasen (Inspireer, Motiveer, Activeer).
 Gebouwd met [Docusaurus](https://docusaurus.io), met dezelfde opzet als [bakspa.nl](https://bakspa.nl), en gepubliceerd op GitHub Pages.
@@ -63,15 +65,20 @@ Alle kleuren staan bovenaan in [`src/css/custom.css`](src/css/custom.css).
 De site wordt gebouwd en gepubliceerd door GitHub Actions (`.github/workflows/deploy.yml`).
 
 - *Settings → Pages → Build and deployment → Source* moet op **GitHub Actions** staan.
-- **Eigen domein:** `docusaurus.config.js` (`url: 'https://tobira-coach.nl'`) en `static/CNAME` (`tobira-coach.nl`).
-  - *Settings → Pages → Custom domain* op `tobira-coach.nl`, met **Enforce HTTPS** aan.
-  - DNS bij de registrar: vier A-records voor `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) en een CNAME-record `www` → `bakspa.github.io`.
+- Het adres staat in `docusaurus.config.js`: `url: 'https://bakspa.github.io'` en `baseUrl = '/tobira-coach/'`.
+
+### Later: overstappen naar het eigen domein tobira-coach.nl
+
+1. In `docusaurus.config.js`: `url: 'https://tobira-coach.nl'` en `const baseUrl = '/';`.
+2. Maak het bestand `static/CNAME` met als enige regel `tobira-coach.nl`.
+3. *Settings → Pages → Custom domain* op `tobira-coach.nl`, met **Enforce HTTPS** aan.
+4. DNS bij de registrar: vier A-records voor `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) en een CNAME-record `www` → `bakspa.github.io`.
 
 ## Lokaal bekijken (optioneel)
 
 ```bash
 npm install
-npm start        # ontwikkelserver op http://localhost:3000/
+npm start        # ontwikkelserver op http://localhost:3000/tobira-coach/
 npm run build    # bouwt de site in de map build/
 ```
 
