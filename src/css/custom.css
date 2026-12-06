@@ -152,7 +152,10 @@
 .section-head p:not(.eyebrow) { color: var(--muted); }
 .note { color: var(--muted); font-size: .9rem; margin-top: 1.5rem; }
 
-/* De reis: TO / BI / RA */
+/* Het boek: omslag + tekst, daaronder TO / BI / RA */
+.boek-intro { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 3rem; align-items: center; margin-bottom: 3rem; }
+.boek-omslag { width: 100%; height: auto; display: block; border-radius: 6px; box-shadow: 0 24px 48px rgba(47, 38, 31, .28), 0 4px 10px rgba(47, 38, 31, .18); transform: rotate(-2deg); }
+.boek-intro p:not(.eyebrow) { max-width: 62ch; }
 .fase-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .fase { position: relative; padding: 2rem; border-radius: var(--radius); background: var(--bg); border: 1px solid var(--border); border-top: 6px solid var(--fase); overflow: hidden; }
 .fase-letters { display: block; font-size: 4.5rem; line-height: .9; font-weight: 800; letter-spacing: -.04em; color: var(--fase); margin-bottom: 1rem; }
@@ -165,7 +168,7 @@
 .fase-tobira { --fase: var(--teal); --fase-soft: rgba(97, 170, 166, .15); }
 .slotzin { margin: 2.5rem 0 0; text-align: center; font-size: 1.2rem; font-weight: 700; color: var(--teal-text); }
 
-/* Filters & programma */
+/* Filters & werkboek */
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
 .chip { border: 1px solid var(--border-strong); background: var(--bg); border-radius: 999px; padding: .45rem 1rem; font: 600 .9rem var(--sans); cursor: pointer; color: var(--text); }
 .chip:hover { border-color: var(--ra); color: var(--ra-text); }
@@ -177,6 +180,7 @@
 .tag { background: var(--fase-soft); padding: .2rem .6rem; border-radius: 6px; font-weight: 700; color: var(--heading); }
 .days { color: var(--muted); }
 .course h3 { font-size: 1.1rem; }
+.course-nr { font-size: .8rem; font-weight: 700; letter-spacing: .04em; color: var(--muted); margin: 0 0 .35rem; }
 .course-text { color: var(--muted); font-size: .95rem; flex: 1; margin: 0 0 .8rem; }
 .cert { font-size: .82rem; color: var(--text); margin: 0 0 1rem; border-top: 1px dashed var(--border-strong); padding-top: .7rem; }
 
@@ -258,7 +262,8 @@ article .avatar { display: none; }
 
 /* Responsive */
 @media (max-width: 900px) {
-  .hero-grid, .over-grid, .contact-grid, .two-col, .fase-grid { grid-template-columns: 1fr; }
+  .hero-grid, .over-grid, .contact-grid, .two-col, .fase-grid, .boek-intro { grid-template-columns: 1fr; }
+  .boek-omslag { max-width: 220px; margin: 0 auto; }
   .hero-art { max-width: 260px; margin: 0 auto; order: -1; }
   .usp-grid, .steps { grid-template-columns: 1fr 1fr; }
 }

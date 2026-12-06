@@ -14,8 +14,8 @@ Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te r
 
 | Wat | Bestand |
 |---|---|
-| Homepage: hero, voordelen, de reis (TO/BI/RA), coaching & workshops, over mij, blogkaarten, FAQ, contact | [`inhoud/home.yml`](inhoud/home.yml) |
-| Programma: de modellen per fase (titel, fase, hoofdstuk, tekst, model) | [`inhoud/programma.yml`](inhoud/programma.yml) |
+| Homepage: hero, voordelen, het boek (met TO/BI/RA), intro werkboek, over mij, blogkaarten, FAQ, contact | [`inhoud/home.yml`](inhoud/home.yml) |
+| Werkboek: de workshops per fase (titel, fase, hoofdstuk, duur, kernmodel, werkblad) | [`inhoud/werkboek.yml`](inhoud/werkboek.yml) |
 | Blogartikelen (blog staat nog uit, zie hieronder) | [`blog/`](blog/) (één `.md`-bestand per artikel) |
 
 ### Een taal- of tikfout herstellen, in je browser
@@ -92,9 +92,9 @@ npm run build    # bouwt de site in de map build/
 
 | Map / bestand | Inhoud |
 |---|---|
-| `inhoud/` | Teksten van de homepage en het programma |
+| `inhoud/` | Teksten van de homepage en de workshops uit het werkboek |
 | `blog/` | Blogartikelen |
-| `static/img/` | Logo, foto, blogillustraties, preview-afbeelding |
+| `static/img/` | Logo, boekomslag, foto, blogillustraties, preview-afbeelding |
 | `illustraties/` | Bronbestanden (SVG) van logo en blogillustraties |
 | `src/pages/index.js` | Opbouw van de homepage (leest `inhoud/`) |
 | `src/components/`, `src/theme/` | Bouwstenen en aanpassingen aan Docusaurus |
