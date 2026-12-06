@@ -1,0 +1,71 @@
+# Het programma: één blok per model of onderdeel.
+#
+# fase: to (Inspiratie), bi (Motivatie), tobira (Intermezzo: het TOBIRA-gesprek) of ra (Activatie)
+# nummer: hoofdstuk in het boek (mag leeg blijven)
+# model: het model of de bron waar het onderdeel op leunt
+
+- fase: to
+  nummer: 1
+  titel: "De blinde vlek: het Johari Window"
+  tekst: Wat weten anderen over jou dat jij zelf niet ziet? Je vergroot je open ruimte en leert feedback te ontvangen als cadeau.
+  model: Johari Window (Luft & Ingham)
+- fase: to
+  nummer: 2
+  titel: "Hoe we denken te denken: de Inferentieladder"
+  tekst: Van feit naar conclusie in een paar seconden. Je leert je eigen ladder af te dalen voordat je een oordeel velt.
+  model: Ladder of Inference (Argyris, Senge)
+- fase: to
+  nummer: 3
+  titel: "Door de bril van de klant"
+  tekst: Perspectief als kompas. Je kijkt naar je team en je besluiten vanuit de mensen voor wie jullie het doen.
+  model: Klantperspectief
+- fase: to
+  nummer: 4
+  titel: "De Circle of Influence"
+  tekst: Stuur waar je kunt sturen. Je verlegt energie van zorgen naar invloed, voor jezelf en voor je team.
+  model: Circle of Influence (Covey)
+- fase: bi
+  nummer: 5
+  titel: "Waarom mensen bewegen"
+  tekst: Autonomie, competentie en verbondenheid. Je ontdekt wat jouw mensen werkelijk motiveert, en wat je per ongeluk afremt.
+  model: Self-Determination Theory (Deci & Ryan)
+- fase: bi
+  nummer: 6
+  titel: "De groeimindset: van fixed naar open"
+  tekst: Fouten als leren, niet als falen. Je bouwt aan een team waarin het veilig is om te proberen.
+  model: Mindset (Dweck)
+- fase: bi
+  nummer: 7
+  titel: "Waardebewust kiezen"
+  tekst: Wat drijft jou als leider? Met het Personal Leadership Canvas maak je je waarden zichtbaar en richtinggevend.
+  model: Personal Leadership Canvas
+- fase: tobira
+  nummer:
+  titel: "Het TOBIRA-gesprek"
+  tekst: De drie fasen in één coachgesprek, in zes stappen. Inclusief de vijf valkuilen van de coachende leidinggevende.
+  model: TOBIRA-gespreksmodel
+- fase: ra
+  nummer: 8
+  titel: "Gedrag veranderen met kleine stapjes"
+  tekst: Motivatie, vermogen en een aanleiding. Je maakt de eerste stap zo klein dat hij werkelijk gezet wordt.
+  model: Fogg Behavior Model
+- fase: ra
+  nummer: 9
+  titel: "Vragen als leiderschap: het GROW-model"
+  tekst: Doel, realiteit, opties, wil. Je leert een gesprek te leiden met vragen in plaats van oplossingen.
+  model: GROW (Whitmore)
+- fase: ra
+  nummer: 10
+  titel: "Feedback als cadeau"
+  tekst: Concreet, eerlijk en met oprechte betrokkenheid. Je geeft feedback die landt, ook als die schuurt.
+  model: SBI & Radical Candor
+- fase: ra
+  nummer: 11
+  titel: "Luisteren om te begrijpen"
+  tekst: De balans tussen je eigen standpunt delen en echt onderzoeken wat de ander denkt.
+  model: Advocacy & Inquiry
+- fase: ra
+  nummer: 12
+  titel: "Situationeel leiden"
+  tekst: Afstemmen op de ander. Je leert per persoon en per taak kiezen tussen sturen, coachen, steunen en loslaten.
+  model: Situationeel Leiderschap (Hersey & Blanchard)

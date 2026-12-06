@@ -1,0 +1,140 @@
+# Teksten van de homepage.
+#
+# Zo pas je iets aan:
+# - Verander alleen de tekst achter de dubbele punt of na het streepje.
+# - Laat de inspringing (spaties vooraan) en de woorden vóór de dubbele punt staan.
+# - In teksten mag je **vet**, *cursief* en [een link](https://voorbeeld.nl) gebruiken.
+# - Begint een tekst met een aanhalingsteken, eindig hem dan ook met een aanhalingsteken.
+
+hero:
+  eyebrow: TOBIRA-Coaching voor leidinggevenden
+  titel: Leiderschap dat *deuren* opent.
+  intro: Je werkt hard, je bent betrokken en je wilt dat je team groeit. En toch haken mensen af en zakt de energie weg. TOBIRA helpt je uit de ivoren toren te stappen en je mensen echt in beweging te brengen, niet door harder te duwen, maar door naast hen te staan bij de deur.
+  knop: Plan een kennismaking
+  knop_tweede: Bekijk de reis
+  rollen:
+    - Inspireer
+    - Motiveer
+    - Activeer
+
+usp:
+  - titel: Uit de praktijk
+    tekst: Geen bureaumodel, maar wat werkt in echte teams
+  - titel: Coachend leiden
+    tekst: Vragen stellen in plaats van antwoorden geven
+  - titel: Met je team
+    tekst: Workshops voor het managementteam onderling
+  - titel: Blijvend
+    tekst: Terugkomsessies die theorie verankeren in de dagelijkse praktijk
+
+reis:
+  eyebrow: De reis
+  titel: Drie fasen, één deur
+  intro: "In het Japans betekent *tobira* (扉) deur. Een echte deur, zwaar, met een drempel. De drie lettergrepen TO, BI en RA geven de drie fasen van de reis hun naam: voor de deur staan, de deur openen, de drempel over."
+  fasen:
+    - letters: TO
+      kleur: to
+      titel: Voor de deur
+      fase: Inspiratie
+      tekst: Het begint bij nieuwsgierigheid. Je leert zien wat je eerder niet zag, je eigen aannames, je blinde vlekken en de dynamiek onder de oppervlakte van je team. Niet door te duwen of te trekken, maar door te laten voelen dat het de moeite waard is om te kijken.
+    - letters: BI
+      kleur: bi
+      titel: De deur openen
+      fase: Motivatie
+      tekst: Nieuwsgierigheid alleen is niet genoeg. De deur echt openen vraagt moed. Je ontdekt wat mensen in beweging zet en hoe je veiligheid biedt, zodat fouten maken leren wordt en geen falen.
+    - letters: RA
+      kleur: ra
+      titel: De drempel over
+      fase: Activatie
+      tekst: Dan de spannendste stap, de eerste voet over de drempel. Met concrete gereedschappen voor gesprekken die leiden tot echte, haalbare verandering. Klein genoeg om werkelijk gezet te worden, en daarna samen reflecteren.
+  slot: De deur staat voor je. Jij bepaalt of je hem opent.
+
+programma:
+  eyebrow: Programma
+  titel: Twaalf modellen, direct toegepast
+  intro: Elk onderdeel koppelt een bewezen model aan jouw leiderschapsstijl, met een workshop, reflectievragen en een herkenbare praktijkcase. Filter op fase. Elk onderdeel kan als losse workshop of als deel van het volledige traject.
+  noot: De modellen sluiten aan op het boek *Leiderschap dat deuren opent*. Zoek je iets specifieks voor jouw team? [Vraag het gerust.](#contact)
+
+vormen:
+  eyebrow: Coaching & workshops
+  titel: Alleen, of samen met je team
+  blokken:
+    - titel: Persoonlijke coaching
+      tekst: Voor de leidinggevende die zelf wil groeien, bijvoorbeeld in een nieuwe rol of op een moment dat het schuurt.
+      punten:
+        - Coachgesprekken in je eigen tempo, op locatie of online
+        - Werken met je eigen situaties en lastige gesprekken
+        - Het TOBIRA-gespreksmodel leren toepassen in je dagelijkse werk
+        - Reflectie tussen de sessies met het werkboek
+    - titel: Traject voor het managementteam
+      tekst: Voor een managementteam of leiderschapsgroep die samen de stap wil zetten naar coachend leiden.
+      punten:
+        - Workshops per fase, voor het managementteam onderling
+        - Oefeningen met jullie eigen casussen en teams
+        - Een gedeelde taal voor feedback, vragen en besluiten
+        - Terugkomsessies om het geleerde te verankeren
+        - "Optioneel: individuele coaching naast het traject"
+  stappen:
+    - titel: Kennismaking
+      tekst: We verkennen waar jij of jullie nu staan (30 min.)
+    - titel: Voorstel
+      tekst: Een traject op maat, met vorm, data en een vaste prijs
+    - titel: De reis
+      tekst: Coaching en workshops door TO, BI en RA
+    - titel: Terugkomen
+      tekst: Samen kijken wat de eerste stappen hebben opgeleverd
+
+over:
+  eyebrow: Over mij
+  titel: Naast je staan bij de deur
+  foto: img/willem-peter-perquin.jpg
+  foto_tekst: Willem-Peter Perquin
+  alineas:
+    - "Ik ben Willem-Peter Perquin. Jarenlang werkte ik met managers, projectleiders, teamleads, product owners, scrum masters en directeuren. Mensen die écht wilden, en die toch vastliepen: in hun communicatie, in hun team, in zichzelf. Niet omdat ze slechte leiders waren, maar omdat niemand hen had geleerd hoe je een gesprek voert dat iemand echt in beweging brengt."
+    - TOBIRA is de neerslag van wat in die gesprekken werkte. Geen academisch model, maar een kompas voor de dagelijkse werkelijkheid van leidinggevenden die willen groeien.
+  feiten:
+    - titel: Boek
+      tekst: Leiderschap dat deuren opent
+    - titel: Werkboek
+      tekst: Workshops en reflectievragen per hoofdstuk
+    - titel: Praktijk
+      tekst: Van teamlead tot directeur
+
+blog:
+  eyebrow: Blog
+  titel: Achter de deur
+  intro: Korte artikelen over leiderschap, coaching en de kleine stappen die het verschil maken.
+  # De artikelen die op de homepage staan (houd er maximaal drie aan). Nieuw artikel? Zet het bovenaan en haal de onderste weg.
+  uitgelicht:
+    - titel: "Waarom TOBIRA? Leiderschap als helpen door deuren te gaan"
+      categorie: Over TOBIRA
+      tekst: Tobira betekent deur. Waarom dat beeld centraal staat, en wat TO, BI en RA betekenen voor jou als leidinggevende.
+      link: /blog/waarom-tobira
+      afbeelding: img/blog/waarom-tobira.png
+
+faq:
+  eyebrow: Vragen
+  titel: Veelgestelde vragen
+  vragen:
+    - vraag: Voor wie is TOBIRA-Coaching bedoeld?
+      antwoord: Voor iedereen die leiding geeft of richting geeft aan anderen, van teamlead, product owner en scrum master tot afdelingshoofd en directeur. Vooral voor wie merkt dat hard werken en goede bedoelingen niet genoeg zijn om een team in beweging te krijgen.
+    - vraag: Moet ik het boek gelezen hebben?
+      antwoord: Nee. Het boek en het werkboek ondersteunen het traject, maar je kunt zonder voorkennis instappen. Tijdens de coaching en workshops werken we met jouw eigen praktijk.
+    - vraag: Wat is het verschil tussen coaching en een workshop?
+      antwoord: Coaching is persoonlijk en gaat over jouw situatie en jouw gesprekken. Een workshop doe je samen met het managementteam, zodat jullie een gedeelde taal ontwikkelen en elkaar scherp houden. Veel teams combineren beide.
+    - vraag: Kan het online?
+      antwoord: Ja. Coachgesprekken kunnen goed online. Workshops voor het managementteam doen we bij voorkeur op locatie, omdat de interactie dan beter landt, maar online is mogelijk.
+    - vraag: Wat kost een traject?
+      antwoord: Dat hangt af van de vorm, de duur en het aantal deelnemers. Je krijgt altijd vooraf een voorstel met een vaste prijs. [Plan een kennismaking.](#contact)
+
+contact:
+  eyebrow: Contact
+  titel: Laten we kennismaken
+  intro: Vertel kort waar je staat en wat je zoekt. Ik reageer binnen twee werkdagen met een voorstel of een moment om te bellen.
+  # LET OP: e-mailadres nog controleren (tijdelijk het Bakspa-adres).
+  email: perquin@bakspa.nl
+  linkedin: https://nl.linkedin.com/in/perquin
+  vormen:
+    - Persoonlijke coaching
+    - Traject managementteam
+    - Losse workshop

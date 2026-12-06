@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80">
+  <rect x="22" y="8" width="38" height="64" fill="#f8aa00"/>
+  <polygon points="22,8 6,15 6,68 22,72" fill="#633825"/>
+  <circle cx="10" cy="41" r="2.2" fill="#f8aa00"/>
+  <text x="74" y="50" font-family="DM Sans" font-weight="800" font-size="40" letter-spacing="-1"><tspan fill="#f39000">TO</tspan><tspan fill="#633825">BI</tspan><tspan fill="#ec6711">RA</tspan></text>
+  <text x="76" y="70" font-family="DM Sans" font-weight="700" font-size="12.5" letter-spacing="5.2" fill="#7a6c62">COACHING</text>
+</svg>
