@@ -6,8 +6,10 @@ const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
 
-// De site draait op het eigen domein tobira-coach.nl (zie ook static/CNAME).
-const baseUrl = '/';
+// Tijdelijk draait de site op https://bakspa.github.io/tobira-coach/.
+// Overstappen naar het eigen domein tobira-coach.nl? Zie de readme:
+// zet dan url op 'https://tobira-coach.nl', baseUrl op '/' en voeg static/CNAME weer toe.
+const baseUrl = '/tobira-coach/';
 
 // Leest alle .yml-bestanden in `inhoud/` en maakt ze beschikbaar voor de homepage.
 function inhoudPlugin() {
@@ -38,7 +40,7 @@ const config = {
   tagline: 'Leiderschap dat deuren opent',
   favicon: 'img/favicon.svg',
 
-  url: 'https://tobira-coach.nl',
+  url: 'https://bakspa.github.io',
   baseUrl,
   organizationName: 'Bakspa',
   projectName: 'tobira-coach',
