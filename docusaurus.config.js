@@ -11,6 +11,10 @@ const yaml = require('js-yaml');
 // zet dan url op 'https://tobira-coach.nl', baseUrl op '/' en voeg static/CNAME weer toe.
 const baseUrl = '/tobira-coach/';
 
+// De blog staat nog uit. Zet dit op true om de blog (map blog/), het menu-item
+// en de blogsectie op de homepage aan te zetten.
+const BLOG_AAN = false;
+
 // Leest alle .yml-bestanden in `inhoud/` en maakt ze beschikbaar voor de homepage.
 function inhoudPlugin() {
   const dir = path.join(__dirname, 'inhoud');
@@ -69,7 +73,7 @@ const config = {
       'classic',
       {
         docs: false,
-        blog: {
+        blog: BLOG_AAN ? {
           routeBasePath: 'blog',
           blogTitle: 'Blog',
           blogDescription: 'Artikelen over leiderschap, coaching en de TOBIRA-reis: inspireren, motiveren en activeren.',
@@ -80,7 +84,7 @@ const config = {
           onUntruncatedBlogPosts: 'ignore',
           feedOptions: {type: null},
           editUrl: 'https://github.com/Bakspa/tobira-coach/edit/main/',
-        },
+        } : false,
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
@@ -90,6 +94,8 @@ const config = {
   ],
 
   plugins: [inhoudPlugin],
+
+  customFields: {blogAan: BLOG_AAN},
 
   themeConfig: {
     image: 'img/social-default.png',
@@ -113,7 +119,7 @@ const config = {
         {to: '/#reis', label: 'De reis', position: 'left', activeBaseRegex: '^$'},
         {to: '/#programma', label: 'Programma', position: 'left', activeBaseRegex: '^$'},
         {to: '/#vormen', label: 'Coaching & workshops', position: 'left', activeBaseRegex: '^$'},
-        {to: '/blog', label: 'Blog', position: 'left', activeBasePath: 'blog'},
+        ...(BLOG_AAN ? [{to: '/blog', label: 'Blog', position: 'left', activeBasePath: 'blog'}] : []),
         {to: '/#over', label: 'Over mij', position: 'right', activeBaseRegex: '^$'},
         {to: '/#faq', label: 'Vragen', position: 'right', activeBaseRegex: '^$'},
         {to: '/#contact', label: 'Kennismaken', position: 'right', className: 'navbar-cta', activeBaseRegex: '^$'},
@@ -122,7 +128,7 @@ const config = {
     footer: {
       style: 'dark',
       copyright:
-        '© ' + new Date().getFullYear() + ' TOBIRA-Coaching · Willem-Peter Perquin<br><span class="footer-tm">TOBIRA (扉) is Japans voor <em>deur</em>. Inspireer · Motiveer · Activeer.</span>',
+        '© ' + new Date().getFullYear() + ' TOBIRA-Coaching · Willem-Peter Perquin<br><span class="footer-tm">TOBIRA® is een geregistreerd Europees woordmerk (merknummer EM019361858).<br>TOBIRA (扉) is Japans voor <em>deur</em>. Inspireer · Motiveer · Activeer.</span>',
     },
   },
 };

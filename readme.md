@@ -6,6 +6,8 @@ Website van TOBIRA-Coaching: coaching en workshops voor leidinggevenden, in drie
 Gebouwd met [Docusaurus](https://docusaurus.io), met dezelfde opzet als [bakspa.nl](https://bakspa.nl), en gepubliceerd op GitHub Pages.
 Kleuren en sfeer komen uit het boekontwerp *Leiderschap dat deuren opent*.
 
+TOBIRA® is een geregistreerd Europees woordmerk (merknummer EM019361858). De vermelding staat in de footer (`docusaurus.config.js`) en met ® bovenaan de homepage (`inhoud/home.yml`).
+
 ## Teksten aanpassen
 
 Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te raken.
@@ -14,7 +16,7 @@ Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te r
 |---|---|
 | Homepage: hero, voordelen, de reis (TO/BI/RA), coaching & workshops, over mij, blogkaarten, FAQ, contact | [`inhoud/home.yml`](inhoud/home.yml) |
 | Programma: de modellen per fase (titel, fase, hoofdstuk, tekst, model) | [`inhoud/programma.yml`](inhoud/programma.yml) |
-| Blogartikelen | [`blog/`](blog/) (één `.md`-bestand per artikel) |
+| Blogartikelen (blog staat nog uit, zie hieronder) | [`blog/`](blog/) (één `.md`-bestand per artikel) |
 
 ### Een taal- of tikfout herstellen, in je browser
 
@@ -39,6 +41,10 @@ Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te r
 - **Bolletjeslijst met amber stippen:** zet de lijst tussen `<div className="checks">` en `</div>`.
 - **Bouwstenen:** `<Cta titel="…">tekst</Cta>` (blok met kennismakingsknop) en `<DeelOpLinkedIn tekst="Herkenbaar?" />`.
 - Gebruik geen accolades `{ }` in gewone tekst; die betekenen iets speciaals.
+
+### Blog aanzetten
+
+De blog staat nog uit: er is geen menu-item, geen blogsectie op de homepage en de pagina's onder `/blog` worden niet gebouwd. Het eerste artikel staat al klaar in `blog/`. Aanzetten: zet in `docusaurus.config.js` `const BLOG_AAN = false;` op `true`.
 
 ### Nieuw blogartikel
 
