@@ -280,7 +280,7 @@ article .avatar { display: none; }
 .theme-doc-markdown h2 { color: var(--ra); margin-top: 2.6rem; }
 .theme-doc-markdown h4 { font-size: 1rem; color: var(--bi); margin: 1.4rem 0 .4rem; }
 .theme-doc-markdown table { display: table; width: 100%; font-size: .93rem; }
-.theme-doc-markdown th { background: var(--night); color: var(--white); text-align: left; }
+.theme-doc-markdown table th { background: var(--night); color: var(--white); text-align: left; }
 .theme-doc-markdown td, .theme-doc-markdown th { border-color: var(--border); vertical-align: top; }
 .pagination-nav__link { border-color: var(--border); }
 .pagination-nav__link:hover { border-color: var(--ra); }
