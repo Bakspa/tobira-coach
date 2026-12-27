@@ -72,7 +72,14 @@ const config = {
     [
       'classic',
       {
-        docs: false,
+        // Het werkboek: elke workshop een eigen pagina onder /werkboek/.
+        // De pagina's in de map werkboek/ worden gemaakt met scripts/werkboek2mdx.py (zie de readme).
+        docs: {
+          path: 'werkboek',
+          routeBasePath: 'werkboek',
+          sidebarPath: require.resolve('./sidebars.js'),
+          breadcrumbs: false,
+        },
         blog: BLOG_AAN ? {
           routeBasePath: 'blog',
           blogTitle: 'Blog',
@@ -117,7 +124,7 @@ const config = {
       // activeBaseRegex '^$' voorkomt dat de #-links altijd als "actief" oplichten.
       items: [
         {to: '/#boek', label: 'Het boek', position: 'left', activeBaseRegex: '^$'},
-        {to: '/#werkboek', label: 'Werkboek', position: 'left', activeBaseRegex: '^$'},
+        {to: '/werkboek/', label: 'Werkboek', position: 'left', activeBasePath: 'werkboek'},
         ...(BLOG_AAN ? [{to: '/blog', label: 'Blog', position: 'left', activeBasePath: 'blog'}] : []),
         {to: '/#over', label: 'Over mij', position: 'right', activeBaseRegex: '^$'},
         {to: '/#faq', label: 'Vragen', position: 'right', activeBaseRegex: '^$'},
