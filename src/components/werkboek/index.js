@@ -24,6 +24,7 @@ export function Werkblad({code}) {
       </a>
       <div className="wb-download-tekst">
         <p>Print het werkblad bij voorkeur op <strong>A3</strong> (A4 kan ook, maar geeft minder schrijfruimte). Eén los vel per deelnemer, zodat iedereen het mee naar huis kan nemen.</p>
+        <p className="wb-download-bron">Onderaan elk werkblad staat de bronvermelding. Laat die staan als je het werkblad gebruikt of doorgeeft.</p>
         <PdfLink href={w.pdf}>Download werkblad (PDF)</PdfLink>
       </div>
     </div>
@@ -77,5 +78,16 @@ export function WerkboekKop() {
         <a className="btn btn-ghost" href="#werkbladen-downloaden">Naar de downloads</a>
       </div>
     </div>
+  );
+}
+
+// Copyright en bronvermelding onderaan elke werkboekpagina.
+export function Bronvermelding() {
+  const jaar = new Date().getFullYear();
+  return (
+    <aside className="wb-bron">
+      <p><strong>© {jaar} Willem-Peter Perquin</strong> · Uit het werkboek bij <em>TOBIRA – Leiderschap dat deuren opent</em>.</p>
+      <p>Gebruik en vermenigvuldiging van teksten en werkbladen alleen met bronvermelding: <strong>TOBIRA-werkboek, www.tobira-coach.nl</strong>. TOBIRA® is een geregistreerd Europees woordmerk (EM019361858).</p>
+    </aside>
   );
 }

@@ -69,7 +69,9 @@ rm -rf static/werkboek static/img/werkboek
 python3 scripts/werkbladen.py werkboek_TOBIRA_vX.pdf /tmp/werkboek-meta.json static src/data/werkbladen.json
 ```
 
-Nodig: Python 3 met `python-docx` en `Pillow`, LibreOffice (stap 1) en poppler (`pdftotext`, `pdftoppm`, `pdftocairo`, `pdfunite`).
+Op elke pagina van de werkbladen komt automatisch een voetregel met logo, copyright, de bronvermelding en www.tobira-coach.nl, plus een lichte bronvermelding langs de rechterrand; ook de PDF-eigenschappen (titel, auteur, copyright) worden ingevuld. Tekst en jaartal aanpassen: bovenaan `scripts/merk.py`.
+
+Nodig: Python 3 met `python-docx`, `Pillow`, `pypdf` en `reportlab`, LibreOffice (stap 1) en poppler (`pdftotext`, `pdftoppm`, `pdftocairo`, `pdfunite`).
 
 Het script herkent de vaste opbouw van het werkboek: `WORKSHOP n — titel` als hoofdstuk, de kop-tabel met tijdsduur, het blokkenschema, kaders voor materialen, voorbereiding en facilitatortips, de blokken met stappen, valkuilen, reflectievragen en `WERKBLAD — WORKSHOP n: naam`. Houd die opbouw aan in nieuwe versies.
 Kijk daarna of de workshopkaarten in `inhoud/werkboek.yml` nog kloppen (duur, hoofdstuk, werkblad).
