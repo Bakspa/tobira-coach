@@ -104,7 +104,7 @@ function Boek({b}) {
   );
 }
 
-function Werkboek({w, lijst, onKies}) {
+function Werkboek({w, lijst}) {
   const [filter, setFilter] = useState('all');
   const zichtbaar = lijst.filter((c) => filter === 'all' || c.fase === filter);
   return (
@@ -127,11 +127,12 @@ function Werkboek({w, lijst, onKies}) {
               <h3>{c.titel}</h3>
               <p className="course-text">{c.tekst}</p>
               <p className="cert">Kernmodel: {c.kernmodel}<br />Werkblad: {c.werkblad}</p>
-              <Link className="link" to="#contact" onClick={() => onKies(`Workshop ${c.nummer}: ${c.titel}`)}>Vraag over deze workshop →</Link>
+              <Link className="link" to={`/werkboek/${c.pagina}/`}>Bekijk de workshop →</Link>
             </article>
           ))}
         </div>
         {w.noot && <p className="note"><Tekst>{w.noot}</Tekst></p>}
+        {w.knop && <p><Link className="btn" to="/werkboek/">{w.knop}</Link></p>}
       </div>
     </section>
   );
@@ -264,7 +265,7 @@ export default function Home() {
           </div>
         </section>
         <Boek b={home.boek} />
-        <Werkboek w={home.werkboek} lijst={werkboek} onKies={setGekozen} />
+        <Werkboek w={home.werkboek} lijst={werkboek} />
         <Over o={home.over} />
         {blogAan && <Blog b={home.blog} linkedin={home.contact.linkedin} />}
         <Faq f={home.faq} />

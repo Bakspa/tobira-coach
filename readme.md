@@ -15,7 +15,8 @@ Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te r
 | Wat | Bestand |
 |---|---|
 | Homepage: hero, voordelen, het boek (met TO/BI/RA), intro werkboek, over mij, blogkaarten, FAQ, contact | [`inhoud/home.yml`](inhoud/home.yml) |
-| Werkboek: de workshops per fase (titel, fase, hoofdstuk, duur, kernmodel, werkblad) | [`inhoud/werkboek.yml`](inhoud/werkboek.yml) |
+| Werkboek op de homepage: de workshopkaarten (titel, fase, hoofdstuk, duur, kernmodel, werkblad, pagina) | [`inhoud/werkboek.yml`](inhoud/werkboek.yml) |
+| Werkboek-pagina's onder `/werkboek/`: overzicht, 12 workshops en 2 bijlagen | [`werkboek/`](werkboek/) (gemaakt uit het werkboek, zie hieronder) |
 | Blogartikelen (blog staat nog uit, zie hieronder) | [`blog/`](blog/) (één `.md`-bestand per artikel) |
 
 ### Een taal- of tikfout herstellen, in je browser
@@ -51,6 +52,27 @@ De blog staat nog uit: er is geen menu-item, geen blogsectie op de homepage en d
 1. Kopieer `blog/2026-12-06-waarom-tobira.md` naar `JJJJ-MM-DD-korte-titel.md` en pas de gegevens bovenaan aan.
 2. Maak een illustratie (1200×627) in `static/img/blog/`. Het voorbeeld staat in [`illustraties/`](illustraties/) (`rsvg-convert bron.svg -o static/img/blog/naam.png`).
 3. Zet het artikel bovenaan bij `blog: uitgelicht:` in `inhoud/home.yml` als het op de homepage moet staan (maximaal drie).
+
+## Het werkboek bijwerken
+
+De pagina's onder `/werkboek/` en de werkbladen (PDF) komen rechtstreeks uit het Word-bestand van het werkboek. Nieuwe versie van het werkboek? Maak alles opnieuw aan in plaats van de pagina's met de hand aan te passen:
+
+```bash
+# 1. PDF van het werkboek maken (of exporteer de PDF vanuit Word; dat geeft de mooiste werkbladen)
+soffice --headless --convert-to pdf werkboek_TOBIRA_vX.docx
+
+# 2. Pagina's maken in werkboek/ (de map wordt overschreven)
+python3 scripts/werkboek2mdx.py werkboek_TOBIRA_vX.docx werkboek /tmp/werkboek-meta.json
+
+# 3. Werkbladen knippen naar static/werkboek/ (PDF) en static/img/werkboek/ (voorbeeld)
+rm -rf static/werkboek static/img/werkboek
+python3 scripts/werkbladen.py werkboek_TOBIRA_vX.pdf /tmp/werkboek-meta.json static src/data/werkbladen.json
+```
+
+Nodig: Python 3 met `python-docx` en `Pillow`, LibreOffice (stap 1) en poppler (`pdftotext`, `pdftoppm`, `pdftocairo`, `pdfunite`).
+
+Het script herkent de vaste opbouw van het werkboek: `WORKSHOP n — titel` als hoofdstuk, de kop-tabel met tijdsduur, het blokkenschema, kaders voor materialen, voorbereiding en facilitatortips, de blokken met stappen, valkuilen, reflectievragen en `WERKBLAD — WORKSHOP n: naam`. Houd die opbouw aan in nieuwe versies.
+Kijk daarna of de workshopkaarten in `inhoud/werkboek.yml` nog kloppen (duur, hoofdstuk, werkblad).
 
 ## Kleuren (uit het boekontwerp)
 
@@ -92,9 +114,12 @@ npm run build    # bouwt de site in de map build/
 
 | Map / bestand | Inhoud |
 |---|---|
-| `inhoud/` | Teksten van de homepage en de workshops uit het werkboek |
+| `inhoud/` | Teksten van de homepage en de workshopkaarten |
+| `werkboek/` | De werkboek-pagina's (gemaakt met `scripts/werkboek2mdx.py`) |
+| `scripts/` | Scripts om het werkboek om te zetten naar pagina's en werkbladen |
 | `blog/` | Blogartikelen |
-| `static/img/` | Logo, boekomslag, foto, blogillustraties, preview-afbeelding |
+| `static/img/` | Logo, boekomslag, foto, blogillustraties, voorbeelden van de werkbladen |
+| `static/werkboek/` | De werkbladen als PDF |
 | `illustraties/` | Bronbestanden (SVG) van logo en blogillustraties |
 | `src/pages/index.js` | Opbouw van de homepage (leest `inhoud/`) |
 | `src/components/`, `src/theme/` | Bouwstenen en aanpassingen aan Docusaurus |

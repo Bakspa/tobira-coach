@@ -13,7 +13,7 @@ hero:
   knop: Over het boek
   knop_link: "#boek"
   knop_tweede: Naar het werkboek
-  knop_tweede_link: "#werkboek"
+  knop_tweede_link: /werkboek/
   rollen:
     - Inspireer
     - Motiveer
@@ -61,8 +61,9 @@ boek:
 werkboek:
   eyebrow: Het werkboek
   titel: Van lezen naar doen
-  intro: Het werkboek is de praktijkcompanion bij het boek. Bij elk hoofdstuk hoort een workshop met een stap-voor-stap facilitatorgids, materialen, tips en kant-en-klare werkbladen. Bedoeld voor HR-professionals, facilitators en leidinggevenden die de workshop zelf met hun managementteam willen draaien. Filter op fase.
-  noot: Elke workshop sluit af met een persoonlijk commitment en een follow-up na twee tot vier weken. Vragen over een workshop? [Neem contact op.](#contact)
+  intro: Het werkboek is de praktijkcompanion bij het boek. Bij elk hoofdstuk hoort een workshop met een stap-voor-stap facilitatorgids, materialen, tips en kant-en-klare werkbladen. Bedoeld voor HR-professionals, facilitators en leidinggevenden die de workshop zelf met hun managementteam willen draaien. Filter op fase en klik door naar de volledige workshop, met alle stappen, reflectievragen en het werkblad om te downloaden.
+  noot: Elke workshop sluit af met een persoonlijk commitment en een korte check-in van 15 minuten, vier weken later. Vragen over een workshop? [Neem contact op.](#contact)
+  knop: Naar het werkboek
 
 over:
   eyebrow: Over mij
@@ -105,7 +106,7 @@ faq:
     - vraag: Moet ik de workshops in volgorde doen?
       antwoord: Nee. De workshops volgen de fasen TO, BI en RA, maar elke workshop staat op zichzelf. Kies wat past bij wat er nu in je team speelt.
     - vraag: Waar vind ik de werkbladen?
-      antwoord: De werkbladen staan achterin elk workshophoofdstuk van het werkboek en zijn gemaakt om op A4 of A3 te printen. Een digitale versie om te downloaden komt op deze site.
+      antwoord: "Achterin elk workshophoofdstuk van het werkboek, en als PDF op deze site: per workshop of [allemaal tegelijk](/werkboek/#werkbladen-downloaden). Print ze bij voorkeur op A3."
 
 contact:
   eyebrow: Contact
