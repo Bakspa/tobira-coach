@@ -2,7 +2,7 @@
 import MDXComponents from '@theme-original/MDXComponents';
 import Cta from '@site/src/components/Cta';
 import DeelOpLinkedIn from '@site/src/components/DeelOpLinkedIn';
-import {Werkblad, Downloads, WerkboekKop} from '@site/src/components/werkboek';
+import {Werkblad, Downloads, WerkboekKop, Bronvermelding} from '@site/src/components/werkboek';
 
 export default {
   ...MDXComponents,
@@ -11,4 +11,5 @@ export default {
   Werkblad,
   Downloads,
   WerkboekKop,
+  Bronvermelding,
 };

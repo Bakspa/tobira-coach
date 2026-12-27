@@ -321,6 +321,10 @@ article .avatar { display: none; }
 .wb-download-voorbeeld img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 10px 24px rgba(72, 58, 48, .12); transition: transform .2s; }
 .wb-download-voorbeeld:hover img { transform: translateY(-2px); }
 .wb-download-tekst p { font-size: .95rem; color: var(--text); }
+.wb-download-tekst .wb-download-bron { font-size: .85rem; color: var(--muted); }
+.wb-bron { margin-top: 3rem; padding-top: 1rem; border-top: 2px solid var(--to); font-size: .85rem; color: var(--muted); }
+.wb-bron p { margin-bottom: .3rem; }
+.wb-bron strong { color: var(--heading); }
 
 .wb-kop { background: linear-gradient(160deg, #6b4e33 0%, var(--night) 50%, var(--night-deep) 100%); color: #eadfd5; border-radius: var(--radius); padding: 1.6rem 1.8rem; margin-bottom: 2rem; }
 .wb-kop p { color: #eadfd5; }

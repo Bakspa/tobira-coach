@@ -344,7 +344,7 @@ for s in secties:
               'slug': slug, 'description': tagline}
         head = (f'<p className="wb-fase wb-fase-{fase}">{FASELABEL[fase]}</p>\n\n'
                 f'<p className="wb-tagline">{esc(tagline)}</p>\n\n')
-        (OUT / f'{nr:02d}-{slug.split("-", 1)[1]}.mdx').write_text(front(fm) + head + body_md, encoding='utf-8')
+        (OUT / f'{nr:02d}-{slug.split("-", 1)[1]}.mdx').write_text(front(fm) + head + body_md + '\n<Bronvermelding />\n', encoding='utf-8')
         meta['workshops'].append(page)
     elif h1.startswith('BIJLAGE'):
         code = h1.split()[1]
@@ -355,7 +355,7 @@ for s in secties:
         fm = {'title': f'Bijlage {code}: {titel}', 'sidebar_label': f'Bijlage {code}: {titel}',
               'sidebar_position': 20 + ord(code) - 64, 'slug': slug}
         dl = f'<Werkblad code="{code}" naam="{titel}" bijlage />\n\n'
-        (OUT / f'{slug}.mdx').write_text(front(fm) + dl + body_md, encoding='utf-8')
+        (OUT / f'{slug}.mdx').write_text(front(fm) + dl + body_md + '\n<Bronvermelding />\n', encoding='utf-8')
         meta['bijlagen'].append({'code': code, 'titel': titel, 'slug': slug})
     elif h1.startswith('Hoe gebruik'):
         meta['intro_items'] = True
@@ -399,6 +399,6 @@ txt = tidy(txt)
 fm = {'title': 'Het werkboek', 'sidebar_label': 'Overzicht', 'sidebar_position': 1, 'slug': '/',
       'description': 'Het werkboek bij TOBIRA – Leiderschap dat deuren opent: twaalf workshops met stap-voor-stap facilitatorinstructies, reflectievragen en werkbladen om te downloaden.'}
 (OUT / 'index.mdx').write_text(front(fm) + '<WerkboekKop />\n\n## Hoe gebruik je dit werkboek?\n\n' + txt
-                               + '\n## Werkbladen downloaden\n\n<Downloads />\n', encoding='utf-8')
+                               + '\n## Werkbladen downloaden\n\n<Downloads />\n\n<Bronvermelding />\n', encoding='utf-8')
 json.dump(meta, open(META, 'w'), ensure_ascii=False, indent=1)
 print(len(meta['workshops']), 'workshops,', len(meta['bijlagen']), 'bijlagen')
