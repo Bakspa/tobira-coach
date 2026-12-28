@@ -134,7 +134,7 @@ const config = {
     footer: {
       style: 'dark',
       copyright:
-        '© ' + new Date().getFullYear() + ' TOBIRA-Coaching · Willem-Peter Perquin<br><span class="footer-tm">TOBIRA® is een geregistreerd Europees woordmerk (merknummer EM019361858).<br>TOBIRA (扉) is Japans voor <em>deur</em>. Inspireer · Motiveer · Activeer.</span>',
+        '© ' + new Date().getFullYear() + ' TOBIRA-Coaching<br><span class="footer-tm">TOBIRA® is een geregistreerd Europees woordmerk (merknummer EM019361858).<br>TOBIRA (扉) is Japans voor <em>deur</em>. Inspireer · Motiveer · Activeer.</span>',
     },
   },
 };
