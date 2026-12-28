@@ -86,7 +86,7 @@ export function Bronvermelding() {
   const jaar = new Date().getFullYear();
   return (
     <aside className="wb-bron">
-      <p><strong>© {jaar} Willem-Peter Perquin</strong> · Uit het werkboek bij <em>TOBIRA – Leiderschap dat deuren opent</em>.</p>
+      <p><strong>© {jaar} TOBIRA-Coaching</strong> · Uit het werkboek bij <em>TOBIRA – Leiderschap dat deuren opent</em>.</p>
       <p>Gebruik en vermenigvuldiging van teksten en werkbladen alleen met bronvermelding: <strong>TOBIRA-werkboek, www.tobira-coach.nl</strong>. TOBIRA® is een geregistreerd Europees woordmerk (EM019361858).</p>
     </aside>
   );

@@ -15,13 +15,13 @@ from reportlab.lib.colors import HexColor
 from reportlab.pdfgen import canvas
 
 JAAR = date.today().year
-AUTEUR = 'Willem-Peter Perquin'
+AUTEUR = 'TOBIRA-Coaching'
 SITE = 'www.tobira-coach.nl'
 BOEK = 'TOBIRA – Leiderschap dat deuren opent'
 REGEL_1 = f'© {JAAR} {AUTEUR} · Uit het werkboek bij {BOEK}'
 REGEL_2 = ('Gebruik en vermenigvuldiging alleen met bronvermelding. '
            'TOBIRA® is een geregistreerd Europees woordmerk (EM019361858).')
-RAND = f'© {JAAR} TOBIRA-Coaching · {AUTEUR} · {SITE}'
+RAND = f'© {JAAR} {AUTEUR} · {SITE}'
 
 AMBER, BRUIN, ORANJE = HexColor('#f8aa00'), HexColor('#633825'), HexColor('#ec6711')
 DONKER, GRIJS, LICHT = HexColor('#483a30'), HexColor('#7a6c62'), HexColor('#c9bdb2')
