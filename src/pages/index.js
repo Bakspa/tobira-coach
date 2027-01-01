@@ -154,11 +154,12 @@ function Buddyboekje({b}) {
           <div className="koffie-tekst">
             <h3><Tekst>{k.titel}</Tekst></h3>
             <p><Tekst>{k.tekst}</Tekst></p>
+            {k.koppeling && <p><Tekst>{k.koppeling}</Tekst></p>}
             <p className="koffie-slot"><Tekst>{k.slot}</Tekst></p>
           </div>
           <ol className="koffie-letters">
             {k.letters.map((l, i) => (
-              <li key={i}><span className="koffie-letter" aria-hidden="true">{l.letter}</span><div><strong>{l.woord}</strong><span>{l.vraag}</span></div></li>
+              <li key={i}><span className="koffie-letter" aria-hidden="true">{l.letter}</span><div><strong>{l.woord}</strong><span>{l.vraag}</span>{l.stap && <em className="koffie-stap">{l.stap}</em>}</div></li>
             ))}
           </ol>
         </div>

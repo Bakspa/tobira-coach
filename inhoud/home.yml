@@ -87,22 +87,29 @@ buddyboekje:
     letters:
       - letter: K
         woord: Koers
+        stap: Stap 3 · Verbeelden · BI
         vraag: Waar wil je naartoe? Hoe ziet het eruit als het gelukt is?
       - letter: O
         woord: Observatie
+        stap: Stap 1 · Waarnemen · TO
         vraag: Wat zie je nu gebeuren?
       - letter: F
         woord: Frictie
+        stap: Stap 2 · Verdiepen · TO
         vraag: Wat zit er in de weg?
       - letter: F
         woord: Focus
+        stap: Stap 5 · Kiezen · RA
         vraag: Wat pak je als eerste aan?
       - letter: I
         woord: Idee
+        stap: Stap 4 · Verkennen · BI
         vraag: Wat zou je kunnen proberen, en wat verwacht je ervan?
       - letter: E
         woord: Eerste stap
+        stap: Stap 6 · Bewegen · RA
         vraag: Wat ga je doen, en wanneer kijken we samen terug?
+    koppeling: "KOFFIE is geen tweede model, maar een geheugensteun om het TOBIRA-gespreksmodel uit het boek toe te passen: elke vraag hoort bij één van de zes TOBIRA-stappen. De volgorde is bewust anders. KOFFIE begint bij de koers, omdat een gesprek aan tafel daar het makkelijkst op gang komt; TOBIRA begint bij waarnemen. Is de koers nog niet helder? Ga dan eerst terug naar observatie en frictie."
     slot: "'Heb je al gedacht aan…?' is een advies met een vraagteken: zo komt OMA via de achterdeur toch binnen. Laat OMA thuis, maar sluit haar niet op."
 
 coaching:
