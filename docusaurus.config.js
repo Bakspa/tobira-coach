@@ -107,7 +107,7 @@ const config = {
   themeConfig: {
     image: 'img/social-default.png',
     metadata: [
-      {name: 'theme-color', content: '#483a30'},
+      {name: 'theme-color', content: '#1d1a17'},
     ],
     colorMode: {
       defaultMode: 'light',
@@ -117,7 +117,7 @@ const config = {
     navbar: {
       logo: {
         alt: 'TOBIRA-Coaching',
-        src: 'img/logo/tobira-logo.png',
+        src: 'img/logo/tobira-logo-licht.png',
         height: 40,
       },
       // Links naast het logo, rechts de kennismakingsknop (zelfde opzet als bakspa.nl).
