@@ -15,16 +15,16 @@
   --night: #483a30;       /* donker van de omslag */
   --night-deep: #2f261f;
 
-  /* Donkere achtergrond, zoals bakspa.nl: rustiger en minder fel dan wit */
-  --bg: #18191b;
-  --cream: #202124;       /* iets lichtere vlakken */
-  --sand: #26272a;
-  --border: #303236;
-  --border-strong: #3a3c40;
+  /* Donkere achtergrond zoals bakspa.nl, iets warmer getint: rustiger en minder fel dan wit */
+  --bg: #1d1a17;
+  --cream: #26221e;       /* iets lichtere vlakken */
+  --sand: #2d2824;
+  --border: #3a332d;
+  --border-strong: #463e37;
 
   --heading: #ffffff;
-  --text: #c9c9c9;
-  --muted: #9b9b9b;
+  --text: #d2c9c0;
+  --muted: #a3978c;
   --white: #ffffff;
 
   --to-soft: rgba(248, 170, 0, 0.12);
@@ -76,7 +76,7 @@
 }
 
 /* ---------- Menubalk (zelfde opzet als bakspa.nl) ---------- */
-.navbar { background: rgba(24, 25, 27, .96); border-bottom: 1px solid var(--border); box-shadow: none; backdrop-filter: blur(6px); }
+.navbar { background: rgba(29, 26, 23, .96); border-bottom: 1px solid var(--border); box-shadow: none; backdrop-filter: blur(6px); }
 .navbar__inner { max-width: 1120px; margin: 0 auto; }
 .navbar__brand { margin-right: 2rem; }
 .navbar__logo, .navbar__logo img { height: 40px; }

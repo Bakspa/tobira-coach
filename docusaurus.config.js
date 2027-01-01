@@ -107,7 +107,7 @@ const config = {
   themeConfig: {
     image: 'img/social-default.png',
     metadata: [
-      {name: 'theme-color', content: '#18191b'},
+      {name: 'theme-color', content: '#1d1a17'},
     ],
     colorMode: {
       defaultMode: 'light',
