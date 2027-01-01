@@ -125,6 +125,8 @@ const config = {
       items: [
         {to: '/#boek', label: 'Het boek', position: 'left', activeBaseRegex: '^$'},
         {to: '/werkboek/', label: 'Werkboek', position: 'left', activeBasePath: 'werkboek'},
+        {to: '/#buddyboekje', label: 'Buddyboekje', position: 'left', activeBaseRegex: '^$'},
+        {to: '/#coaching', label: 'Coaching', position: 'left', activeBaseRegex: '^$'},
         ...(BLOG_AAN ? [{to: '/blog', label: 'Blog', position: 'left', activeBasePath: 'blog'}] : []),
         {to: '/#over', label: 'Over mij', position: 'right', activeBaseRegex: '^$'},
         {to: '/#faq', label: 'Vragen', position: 'right', activeBaseRegex: '^$'},

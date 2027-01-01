@@ -197,6 +197,31 @@
 .steps strong { display: block; color: var(--heading); }
 .steps span { color: var(--muted); font-size: .92rem; }
 
+/* Buddyboekje */
+.buddy-uitleg { max-width: 70ch; color: var(--text); margin: -1rem 0 1.5rem; }
+.buddy-kaarten { list-style: none; padding: 0; margin: 0 0 2rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.buddy-kaarten li { border-radius: var(--radius); padding: 1rem 1.2rem; border: 1px solid var(--border); border-top: 5px solid var(--kleur); background: var(--bg); }
+.buddy-kaarten strong { display: block; color: var(--heading); }
+.buddy-kaarten span { color: var(--muted); font-size: .95rem; }
+.buddy-jij { --kleur: #4a90d9; }
+.buddy-buddy { --kleur: #b56200; }
+.buddy-samen { --kleur: #5a9a5a; }
+.koffie { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2rem; background: var(--cream); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.8rem; }
+.koffie h3 { color: var(--ra); font-size: 1.35rem; }
+.koffie-slot { font-size: .92rem; color: var(--muted); border-left: 3px solid var(--to); padding-left: .8rem; }
+.koffie-letters { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }
+.koffie-letters li { display: flex; gap: .9rem; align-items: center; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: .55rem .8rem; }
+.koffie-letter { flex: none; width: 2.2rem; height: 2.2rem; border-radius: 8px; background: var(--ra); color: var(--white); display: grid; place-items: center; font-weight: 800; font-size: 1.2rem; }
+.koffie-letters strong { display: block; color: var(--heading); font-size: .95rem; }
+.koffie-letters div span { display: block; color: var(--muted); font-size: .9rem; }
+
+/* Coachingprogramma */
+.coaching-uitleg { max-width: 70ch; margin: -1rem 0 1.5rem; }
+.coaching-voor { list-style: none; padding: 0; margin: 0 0 1.8rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.coaching-voor li { background: var(--bg); border: 1px solid var(--border); border-left: 5px solid var(--bi); border-radius: var(--radius); padding: 1rem 1.2rem; }
+.coaching-voor strong { display: block; color: var(--heading); }
+.coaching-voor span { color: var(--muted); font-size: .95rem; }
+
 /* Over mij */
 .over-grid { display: grid; grid-template-columns: auto 1.5fr 1fr; gap: 3rem; align-items: center; }
 .portrait { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 4px solid var(--to); }
@@ -262,7 +287,7 @@ article .avatar { display: none; }
 
 /* Responsive */
 @media (max-width: 900px) {
-  .hero-grid, .over-grid, .contact-grid, .two-col, .fase-grid, .boek-intro { grid-template-columns: 1fr; }
+  .hero-grid, .over-grid, .contact-grid, .two-col, .fase-grid, .boek-intro, .koffie, .buddy-kaarten, .coaching-voor { grid-template-columns: 1fr; }
   .boek-omslag { max-width: 220px; margin: 0 auto; }
   .hero-art { max-width: 260px; margin: 0 auto; order: -1; }
   .usp-grid, .steps { grid-template-columns: 1fr 1fr; }

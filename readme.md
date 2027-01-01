@@ -14,7 +14,7 @@ Alle teksten staan in gewone tekstbestanden. Je hoeft geen HTML of code aan te r
 
 | Wat | Bestand |
 |---|---|
-| Homepage: hero, voordelen, het boek (met TO/BI/RA), intro werkboek, over mij, blogkaarten, FAQ, contact | [`inhoud/home.yml`](inhoud/home.yml) |
+| Homepage: hero, voordelen, het boek (IMA, TO/BI/RA), intro werkboek, het buddyboekje (met KOFFIE zonder OMA), het coachingprogramma, over mij, blogkaarten, FAQ, contact | [`inhoud/home.yml`](inhoud/home.yml) |
 | Werkboek op de homepage: de workshopkaarten (titel, fase, hoofdstuk, duur, kernmodel, werkblad, pagina) | [`inhoud/werkboek.yml`](inhoud/werkboek.yml) |
 | Werkboek-pagina's onder `/werkboek/`: overzicht, 12 workshops en 2 bijlagen | [`werkboek/`](werkboek/) (gemaakt uit het werkboek, zie hieronder) |
 | Blogartikelen (blog staat nog uit, zie hieronder) | [`blog/`](blog/) (één `.md`-bestand per artikel) |

@@ -67,7 +67,7 @@ export function WerkboekKop() {
   return (
     <div className="wb-kop">
       <p className="wb-kop-sub"><em>“Inspireer, Motiveer en Activeer”</em></p>
-      <p>Het werkboek hoort bij het boek <strong>TOBIRA – Leiderschap dat deuren opent</strong>. Voor HR-professionals, facilitators en leidinggevenden.</p>
+      <p>Het online werkboek hoort bij het boek <strong>TOBIRA – Leiderschap dat deuren opent</strong>. Voor HR-professionals, facilitators en leidinggevenden.</p>
       <ul className="wb-kop-feiten">
         <li><strong>12</strong> workshops</li>
         <li><strong>15</strong> werkbladen en templates</li>

@@ -138,6 +138,50 @@ function Werkboek({w, lijst}) {
   );
 }
 
+function Buddyboekje({b}) {
+  const k = b.koffie;
+  return (
+    <section id="buddyboekje" className="section">
+      <div className="wrap">
+        <Kop eyebrow={b.eyebrow} titel={b.titel} intro={b.intro} />
+        <p className="buddy-uitleg"><Tekst>{b.uitleg}</Tekst></p>
+        <ul className="buddy-kaarten">
+          {b.kaarten.map((c) => (
+            <li key={c.titel} className={'buddy-' + c.kleur}><strong>{c.titel}</strong><span>{c.tekst}</span></li>
+          ))}
+        </ul>
+        <div className="koffie">
+          <div className="koffie-tekst">
+            <h3><Tekst>{k.titel}</Tekst></h3>
+            <p><Tekst>{k.tekst}</Tekst></p>
+            <p className="koffie-slot"><Tekst>{k.slot}</Tekst></p>
+          </div>
+          <ol className="koffie-letters">
+            {k.letters.map((l, i) => (
+              <li key={i}><span className="koffie-letter" aria-hidden="true">{l.letter}</span><div><strong>{l.woord}</strong><span>{l.vraag}</span></div></li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Coaching({c}) {
+  return (
+    <section id="coaching" className="section section-alt">
+      <div className="wrap">
+        <Kop eyebrow={c.eyebrow} titel={c.titel} intro={c.intro} />
+        <p className="coaching-uitleg"><Tekst>{c.uitleg}</Tekst></p>
+        <ul className="coaching-voor">
+          {c.voor.map((v) => <li key={v.titel}><strong>{v.titel}</strong><span>{v.tekst}</span></li>)}
+        </ul>
+        <p><Link className="btn" to="#contact">{c.knop}</Link></p>
+      </div>
+    </section>
+  );
+}
+
 function Over({o}) {
   return (
     <section id="over" className="section section-dark">
@@ -232,6 +276,8 @@ function Contact({c, werkboek, gekozen, setGekozen}) {
               <option value="">Algemene vraag</option>
               <option>Het boek</option>
               <option>Het werkboek</option>
+              <option>Het buddyboekje</option>
+              <option>Het TOBIRA-coachingprogramma</option>
               {werkboek.map((t) => <option key={t.nummer}>{`Workshop ${t.nummer}: ${t.titel}`}</option>)}
             </select>
           </label>
@@ -244,7 +290,7 @@ function Contact({c, werkboek, gekozen, setGekozen}) {
   );
 }
 
-const ANKERS = ['top', 'boek', 'werkboek', 'over', 'blog', 'faq', 'contact'];
+const ANKERS = ['top', 'boek', 'werkboek', 'buddyboekje', 'coaching', 'over', 'blog', 'faq', 'contact'];
 
 export default function Home() {
   const {home, werkboek} = usePluginData('tobira-inhoud');
@@ -256,7 +302,7 @@ export default function Home() {
   return (
     <Layout
       title="Leiderschap dat deuren opent"
-      description="TOBIRA – Leiderschap dat deuren opent. Het boek en werkboek die leidinggevenden helpen uit hun ivoren toren te stappen en medewerkers echt te betrekken, in drie fasen: Inspireer, Motiveer, Activeer.">
+      description="TOBIRA – Leiderschap dat deuren opent. Het boek, het online werkboek en het buddyboekje die leidinggevenden helpen uit hun ivoren toren te stappen en medewerkers echt te betrekken, in drie fasen: Inspireer, Motiveer, Activeer.">
       <main className="tb">
         <Hero h={home.hero} />
         <section className="usp">
@@ -266,6 +312,8 @@ export default function Home() {
         </section>
         <Boek b={home.boek} />
         <Werkboek w={home.werkboek} lijst={werkboek} />
+        <Buddyboekje b={home.buddyboekje} />
+        <Coaching c={home.coaching} />
         <Over o={home.over} />
         {blogAan && <Blog b={home.blog} linkedin={home.contact.linkedin} />}
         <Faq f={home.faq} />
