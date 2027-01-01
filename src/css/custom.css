@@ -214,6 +214,7 @@
 .koffie-letter { flex: none; width: 2.2rem; height: 2.2rem; border-radius: 8px; background: var(--ra); color: var(--white); display: grid; place-items: center; font-weight: 800; font-size: 1.2rem; }
 .koffie-letters strong { display: block; color: var(--heading); font-size: .95rem; }
 .koffie-letters div span { display: block; color: var(--muted); font-size: .9rem; }
+.koffie-stap { display: inline-block; margin-top: .25rem; font-style: normal; font-size: .72rem; font-weight: 700; letter-spacing: .02em; color: var(--to); background: var(--cream); border-radius: 999px; padding: .05rem .55rem; }
 
 /* Coachingprogramma */
 .coaching-uitleg { max-width: 70ch; margin: -1rem 0 1.5rem; }

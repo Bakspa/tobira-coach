@@ -23,7 +23,7 @@
   tekst: "Zie je eigen ladder. Daal bewust af. Bouw een gedeelde taal."
   hoofdstuk: "Hoofdstuk 2"
   duur: 150 min
-  kernmodel: Ladder of Inference
+  kernmodel: Inferentieladder
   werkblad: Mijn Inferentieladder
   pagina: 2-de-ladder-ontmantelen
 - fase: to
@@ -32,8 +32,8 @@
   tekst: "Breng de reis van een medewerker of stakeholder in kaart en ontdek wat je miste."
   hoofdstuk: "Hoofdstuk 3 + 4"
   duur: 3,5–4 uur
-  kernmodel: Customer Journey, Stakeholder Map & Circle of Influence
-  werkblad: Persona & Journey Map + Circle of Control & Influence
+  kernmodel: Customer Journey Map, Stakeholder Map & Circle of Influence
+  werkblad: Persona & Customer Journey Map + Circle of Control & Influence
   pagina: 3-door-andermans-bril
 - fase: bi
   nummer: 4
