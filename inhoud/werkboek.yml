@@ -11,7 +11,7 @@
 - fase: to
   nummer: 1
   titel: Mijn Johari Window
-  tekst: Vergroot je Arena, verklein je Blinde Vlek en maak de Façade bespreekbaar, met feedback in NVC-taal.
+  tekst: "Vergroot je Arena. Verklein je Blinde Vlek. Maak de Façade bespreekbaar."
   hoofdstuk: "Hoofdstuk 1"
   duur: 120–150 min
   kernmodel: Johari Window
@@ -20,7 +20,7 @@
 - fase: to
   nummer: 2
   titel: De Ladder Ontmantelen
-  tekst: Maak je automatische denkpatronen zichtbaar en bouw een gedeelde teamtaal om de ladder samen af te dalen.
+  tekst: "Zie je eigen ladder. Daal bewust af. Bouw een gedeelde taal."
   hoofdstuk: "Hoofdstuk 2"
   duur: 150 min
   kernmodel: Ladder of Inference
@@ -29,7 +29,7 @@
 - fase: to
   nummer: 3
   titel: Door andermans bril
-  tekst: Breng de reis van een medewerker of stakeholder in kaart, ontdek wat je miste en waar jij je energie op richt.
+  tekst: "Breng de reis van een medewerker of stakeholder in kaart en ontdek wat je miste."
   hoofdstuk: "Hoofdstuk 3 + 4"
   duur: 3,5–4 uur
   kernmodel: Customer Journey, Stakeholder Map & Circle of Influence
@@ -38,7 +38,7 @@
 - fase: bi
   nummer: 4
   titel: SDT in actie
-  tekst: Onderzoek hoe jij als manager autonomie, competentie en verbondenheid voedt, of onbedoeld frustreert.
+  tekst: "Voed autonomie, competentie en verbondenheid, bij je team en bij elkaar."
   hoofdstuk: "Hoofdstuk 5"
   duur: 3,5 uur
   kernmodel: Self-Determination Theory
@@ -47,7 +47,7 @@
 - fase: bi
   nummer: 5
   titel: Van inzicht naar mindset-shift
-  tekst: Herken fixed-mindset patronen en ontwikkel een groeimindset, in jezelf en in je team.
+  tekst: "Van 'zo ben ik nu eenmaal' naar 'dit kan ik nog leren'."
   hoofdstuk: "Hoofdstuk 6"
   duur: 2,5 uur
   kernmodel: Growth Mindset
@@ -56,7 +56,7 @@
 - fase: bi
   nummer: 6
   titel: "Waardebewust leiden: WHY & Personal Leadership Canvas"
-  tekst: Formuleer je persoonlijke leiderschaps-WHY en breng je waarden, krachten, uitdagingen en impact in kaart.
+  tekst: "Weet waarom je leidt. Leid vanuit wie je bent."
   hoofdstuk: "Hoofdstuk 7"
   duur: 90–95 min
   kernmodel: Personal Leadership Canvas
@@ -65,7 +65,7 @@
 - fase: tobira
   nummer: 7
   titel: Het TOBIRA-gespreksmodel
-  tekst: Oefen de zes stappen van TOBIRA als coachend gesprekskader, van waarnemen naar bewegen.
+  tekst: "Aanwezig zijn, vragen stellen, ruimte maken."
   hoofdstuk: Intermezzo
   duur: 2 uur
   kernmodel: TOBIRA-gespreksmodel
@@ -73,8 +73,8 @@
   pagina: 7-tobira-gespreksmodel
 - fase: ra
   nummer: 8
-  titel: Gedragsarchitectuur
-  tekst: Bouw nieuwe leiderschapsgewoonten met het Fogg Behavior Model en Tiny Habits.
+  titel: Gedragsarchitectuur voor duurzame leiderschapsverandering
+  tekst: "Klein beginnen. Slim verankeren. Vieren."
   hoofdstuk: "Hoofdstuk 8"
   duur: 2 uur
   kernmodel: Fogg Behavior Model + Tiny Habits
@@ -83,7 +83,7 @@
 - fase: ra
   nummer: 9
   titel: GROW in de praktijk
-  tekst: Oefen coachende gesprekken met het GROW-model, van antwoorden geven naar vragen stellen.
+  tekst: "Minder antwoorden, betere vragen."
   hoofdstuk: "Hoofdstuk 9"
   duur: 2,5 uur
   kernmodel: GROW-model
@@ -92,7 +92,7 @@
 - fase: ra
   nummer: 10
   titel: Feedbackcultuur bouwen
-  tekst: Maak feedback veilig, concreet en normaal met SBI en Radical Candor.
+  tekst: "Eerlijk én zorgzaam: feedback als cadeau."
   hoofdstuk: "Hoofdstuk 10"
   duur: 3 uur
   kernmodel: SBI + Radical Candor
@@ -101,7 +101,7 @@
 - fase: ra
   nummer: 11
   titel: Balanceren in dialoog
-  tekst: Leer je mening te verdedigen én te onderzoeken, en maak vergaderingen rijker.
+  tekst: "Deel je standpunt. Bevraag dat van de ander."
   hoofdstuk: "Hoofdstuk 11"
   duur: 2 uur
   kernmodel: Advocacy & Inquiry
@@ -110,7 +110,7 @@
 - fase: ra
   nummer: 12
   titel: Afstemmen op de ander
-  tekst: Pas je leiderschapsstijl bewust aan op de ontwikkelfase van je medewerker.
+  tekst: "Geen vaste stijl, maar de stijl die de ander nodig heeft."
   hoofdstuk: "Hoofdstuk 12"
   duur: 2,5–3 uur
   kernmodel: Situationeel Leiderschap
